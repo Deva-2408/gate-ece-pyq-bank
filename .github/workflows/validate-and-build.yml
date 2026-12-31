@@ -1,0 +1,44 @@
+name: Validate and Build PYQ Bank
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/papers/**"
+      - "taxonomy/**"
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate JSON papers and taxonomy
+        run: python scripts/validate.py
+
+      - name: Build flattened bank index
+        run: python scripts/build_index.py
+
+      - name: Auto-commit updated dist index
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/bank.min.json dist/stats.json
+          if git diff --cached --quiet; then
+            echo "No dist changes to commit."
+          else
+            git commit -m "ci: rebuild dist index [skip ci]"
+            git push
+          fi

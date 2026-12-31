@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2027-01-01T03:45:00+05:30",
+  "records": {
+    "EC-2025-S1-Q02": {
+      "attempts": [
+        {
+          "attempt_id": "att_20270101_01",
+          "timestamp": "2027-01-01T03:40:00+05:30",
+          "mode": "topic_drill",
+          "user_answer": {
+            "choices": [
+              "A"
+            ]
+          },
+          "is_correct": false,
+          "marks_awarded": 0,
+          "time_sec": 95,
+          "confidence": 3
+        }
+      ],
+      "mistake": {
+        "error_type": "msq_partial_trap",
+        "sub_flags": [
+          "missed_phase_margin_option"
+        ],
+        "root_cause": "Selected pole splitting (A) but stopped checking after seeing B was false.",
+        "fix_rule": "For MSQs, explicitly evaluate every single option A\u2013D as True/False before submitting.",
+        "severity": "medium"
+      },
+      "srs": {
+        "state": "review",
+        "repetitions": 1,
+        "interval_days": 2,
+        "ease_factor": 2.36,
+        "last_reviewed_at": "2027-01-01T03:40:00+05:30",
+        "next_review_at": "2027-01-03T00:00:00+05:30"
+      }
+    }
+  }
+}

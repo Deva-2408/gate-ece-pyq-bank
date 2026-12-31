@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Deva-2408/gate-ece-pyq-bank/main/schemas/mistake-log.schema.json",
+  "title": "GATE ECE Mistake Tracking & SRS Schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "updated_at",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "records": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "attempts",
+          "srs"
+        ],
+        "properties": {
+          "attempts": {
+            "type": "array"
+          },
+          "mistake": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "error_type": {
+                "enum": [
+                  "conceptual_gap",
+                  "formula_slip",
+                  "msq_partial_trap",
+                  "nat_rounding_or_unit",
+                  "sign_or_algebra",
+                  "misread_stem",
+                  "time_pressure",
+                  "calc_tool_error"
+                ]
+              },
+              "sub_flags": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "root_cause": {
+                "type": "string"
+              },
+              "fix_rule": {
+                "type": "string"
+              },
+              "severity": {
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              }
+            }
+          },
+          "srs": {
+            "type": "object",
+            "required": [
+              "state",
+              "repetitions",
+              "interval_days",
+              "ease_factor",
+              "next_review_at"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

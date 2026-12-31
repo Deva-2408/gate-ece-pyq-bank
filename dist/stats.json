@@ -1,0 +1,21 @@
+{
+  "built_at": "2026-12-31T22:43:34.861720+00:00",
+  "total_papers": 1,
+  "total_questions": 3,
+  "by_subject": {
+    "AC": 1,
+    "EMAG": 1,
+    "NS": 1
+  },
+  "by_type": {
+    "MCQ": 1,
+    "MSQ": 1,
+    "NAT": 1
+  },
+  "by_year": {
+    "2025": 3
+  },
+  "by_gate_2027_status": {
+    "in_syllabus": 3
+  }
+}

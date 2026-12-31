@@ -1,0 +1,15 @@
+# Personal study state & error logs (keep private)
+user-state/mistake-log.json
+user-state/scratchpads/
+
+# Downloaded official PDFs (link via sources/official-manifests.json instead)
+raw-pdfs/
+*.pdf
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

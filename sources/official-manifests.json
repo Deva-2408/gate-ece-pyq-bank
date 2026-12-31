@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "note": "Official non-login upstream IIT archives. Keep raw PDFs local (git-ignored) and verify checksums here.",
+  "archives": [
+    {
+      "id": "iitm-2027-official-portal",
+      "title": "GATE 2027 Official Portal (IIT Madras) - Downloads",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "coverage": "2007-2026 EC papers & 2021-2026 official answer keys"
+    },
+    {
+      "id": "iitg-2026-official-mirror",
+      "title": "GATE 2026 Official Portal (IIT Guwahati) - Archive Mirror",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "coverage": "2007-2025 EC papers & keys mirror"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "EC-2026-S1",
+      "organizing_institute": "IIT Guwahati",
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "sha256_question_pdf": null,
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2025-S1",
+      "organizing_institute": "IIT Roorkee",
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "sha256_question_pdf": null,
+      "sha256_answer_key_pdf": null
+    }
+  ]
+}

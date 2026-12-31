@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0.0",
+  "exam": "GATE",
+  "branch": "EC",
+  "syllabus_year": 2027,
+  "organizing_institute": "IIT Madras",
+  "subjects": {
+    "GA": {
+      "name": "General Aptitude",
+      "section": "GA",
+      "marks_weight": 15,
+      "topics": {
+        "verbal": [
+          "grammar",
+          "vocabulary",
+          "reading-comprehension",
+          "analogies"
+        ],
+        "quantitative": [
+          "arithmetic",
+          "algebra",
+          "geometry",
+          "data-interpretation",
+          "probability-counting"
+        ],
+        "analytical": [
+          "logic-deduction",
+          "seating-blood-relations",
+          "series-coding"
+        ],
+        "spatial": [
+          "transformations",
+          "paper-folding",
+          "pattern-completion"
+        ]
+      }
+    },
+    "EM": {
+      "name": "Engineering Mathematics",
+      "section": "Section 1",
+      "topics": {
+        "linear-algebra": [
+          "vector-spaces",
+          "rank-determinant",
+          "linear-equations",
+          "eigenvalues-eigenvectors"
+        ],
+        "calculus": [
+          "mean-value-theorems",
+          "maxima-minima",
+          "definite-improper-integrals",
+          "multiple-integrals",
+          "taylor-series"
+        ],
+        "ode-pde": [
+          "linear-ode",
+          "euler-cauchy",
+          "ivp-bvp",
+          "legacy-nonlinear-first-order"
+        ],
+        "vector-calc": [
+          "grad-div-curl",
+          "line-surface-volume-integrals",
+          "gauss-green-stokes"
+        ],
+        "complex": [
+          "analytic-functions",
+          "cauchy-integral",
+          "laurent-residue"
+        ],
+        "probability": [
+          "bayes-conditional",
+          "random-variables-distributions",
+          "mean-variance",
+          "correlation-regression"
+        ]
+      },
+      "new_in_2027": [
+        "EM.probability.correlation-regression"
+      ],
+      "legacy_oos_tags": [
+        "EM.ode-pde.legacy-nonlinear-first-order"
+      ]
+    },
+    "NS": {
+      "name": "Networks, Signals and Systems",
+      "section": "Section 2",
+      "topics": {
+        "circuits": [
+          "node-mesh",
+          "thevenin-norton",
+          "superposition-reciprocity",
+          "phasors-power",
+          "max-power-transfer"
+        ],
+        "transients": [
+          "rl-rc-rlc",
+          "laplace-circuits",
+          "two-port-networks",
+          "wye-delta"
+        ],
+        "lti": [
+          "convolution",
+          "poles-zeros-stability",
+          "group-phase-delay"
+        ],
+        "ct-signals": [
+          "fourier-series",
+          "fourier-transform",
+          "nyquist-sampling-reconstruction"
+        ],
+        "dt-signals": [
+          "dtft",
+          "dft",
+          "z-transform",
+          "fir-iir-design",
+          "legacy-dt-processing-of-ct"
+        ]
+      },
+      "new_in_2027": [
+        "NS.ct-signals.nyquist-sampling-reconstruction",
+        "NS.dt-signals.fir-iir-design"
+      ],
+      "legacy_oos_tags": [
+        "NS.dt-signals.legacy-dt-processing-of-ct"
+      ]
+    },
+    "ED": {
+      "name": "Electronic Devices",
+      "section": "Section 3",
+      "topics": {
+        "bands": [
+          "band-formation",
+          "intrinsic-extrinsic",
+          "direct-indirect-bandgap",
+          "carrier-concentration"
+        ],
+        "transport": [
+          "drift-diffusion",
+          "mobility-resistivity",
+          "generation-recombination",
+          "poisson-continuity"
+        ],
+        "junctions": [
+          "pn-junction",
+          "zener-breakdown",
+          "bjt-physics",
+          "mos-capacitor",
+          "mosfet-physics",
+          "mosfet-scaling",
+          "opto-led-photodiode-solar",
+          "legacy-ic-fabrication"
+        ]
+      },
+      "new_in_2027": [
+        "ED.bands.band-formation",
+        "ED.junctions.mosfet-scaling"
+      ],
+      "legacy_oos_tags": [
+        "ED.junctions.legacy-ic-fabrication"
+      ]
+    },
+    "AC": {
+      "name": "Analog Circuits",
+      "section": "Section 4",
+      "topics": {
+        "diode": [
+          "clippers",
+          "clampers",
+          "rectifiers",
+          "voltage-regulators"
+        ],
+        "amplifiers": [
+          "bjt-mosfet-biasing",
+          "small-signal-analysis",
+          "frequency-response",
+          "current-mirrors",
+          "differential-amplifiers",
+          "feedback-topologies"
+        ],
+        "opamp": [
+          "inverting-noninverting-summer",
+          "integrator-differentiator",
+          "active-filters",
+          "schmitt-trigger",
+          "oscillators",
+          "miller-compensation",
+          "phase-margin"
+        ]
+      },
+      "new_in_2027": [
+        "AC.opamp.miller-compensation",
+        "AC.opamp.phase-margin"
+      ],
+      "legacy_oos_tags": []
+    },
+    "DC": {
+      "name": "Digital Circuits",
+      "section": "Section 5",
+      "topics": {
+        "number-sys": [
+          "binary-integers-complements",
+          "floating-point"
+        ],
+        "combinational": [
+          "boolean-kmap",
+          "static-cmos-gates",
+          "mux-demux-decoders",
+          "adders-multipliers"
+        ],
+        "sequential": [
+          "latches-flip-flops",
+          "counters-shift-registers",
+          "fsm-mealy-moore",
+          "setup-hold-critical-path"
+        ],
+        "converters": [
+          "sample-and-hold",
+          "adc",
+          "dac"
+        ],
+        "memory": [
+          "rom-sram-dram"
+        ],
+        "coa": [
+          "instructions-addressing",
+          "alu-datapath-control",
+          "pipelining",
+          "legacy-8085-microprocessor"
+        ]
+      },
+      "new_in_2027": [],
+      "legacy_oos_tags": [
+        "DC.coa.legacy-8085-microprocessor"
+      ]
+    },
+    "CS": {
+      "name": "Control Systems",
+      "section": "Section 6",
+      "topics": {
+        "modeling": [
+          "transfer-function",
+          "block-diagram",
+          "signal-flow-graph"
+        ],
+        "time-domain": [
+          "transient-response",
+          "steady-state-error"
+        ],
+        "stability": [
+          "routh-hurwitz",
+          "root-locus"
+        ],
+        "freq-domain": [
+          "bode-plot",
+          "nyquist-plot",
+          "gain-phase-margin"
+        ],
+        "controllers": [
+          "lead-lag-compensators",
+          "pid-controller"
+        ],
+        "state-space": [
+          "state-transition-matrix",
+          "controllability-observability"
+        ]
+      },
+      "new_in_2027": [
+        "CS.controllers.pid-controller"
+      ],
+      "legacy_oos_tags": []
+    },
+    "CM": {
+      "name": "Communications",
+      "section": "Section 7",
+      "topics": {
+        "random": [
+          "autocorrelation-psd",
+          "white-noise",
+          "noise-in-lti"
+        ],
+        "analog": [
+          "am-dsb-ssb-vsb",
+          "fm-pm-angle-mod",
+          "superheterodyne-receiver",
+          "snr-analog"
+        ],
+        "info-theory": [
+          "entropy",
+          "source-coding",
+          "mutual-information",
+          "channel-capacity"
+        ],
+        "digital": [
+          "pcm-dpcm-dm",
+          "ask-psk-fsk-qam",
+          "isi-nyquist-criterion",
+          "map-ml-matched-filter",
+          "snr-ber",
+          "error-control-hamming-crc",
+          "legacy-tdma-fdma-cdma"
+        ]
+      },
+      "new_in_2027": [
+        "CM.info-theory.source-coding"
+      ],
+      "legacy_oos_tags": [
+        "CM.digital.legacy-tdma-fdma-cdma"
+      ]
+    },
+    "EMAG": {
+      "name": "Electromagnetics",
+      "section": "Section 8",
+      "topics": {
+        "maxwell": [
+          "differential-integral-forms",
+          "boundary-conditions",
+          "poynting-vector"
+        ],
+        "waves": [
+          "uniform-plane-waves",
+          "reflection-refraction",
+          "polarization",
+          "skin-depth",
+          "phase-group-velocity"
+        ],
+        "tx-lines": [
+          "characteristic-impedance",
+          "impedance-matching",
+          "s-parameters",
+          "smith-chart"
+        ],
+        "guided": [
+          "rectangular-circular-waveguide",
+          "optical-fiber"
+        ],
+        "antennas": [
+          "dipole-monopole",
+          "linear-arrays",
+          "friis-radiation-pattern"
+        ]
+      },
+      "new_in_2027": [],
+      "legacy_oos_tags": []
+    }
+  }
+}
