@@ -1,31 +1,34 @@
 {
-  "built_at": "2027-01-01T06:41:03.062765+00:00",
-  "total_papers": 3,
-  "total_questions": 195,
+  "built_at": "2027-01-01T06:49:20.789967+00:00",
+  "total_papers": 6,
+  "total_questions": 390,
   "by_subject": {
-    "AC": 22,
-    "CM": 17,
-    "CS": 15,
-    "DC": 21,
-    "ED": 14,
-    "EM": 27,
-    "EMAG": 13,
-    "GA": 30,
-    "NS": 36
+    "AC": 35,
+    "CM": 37,
+    "CS": 28,
+    "DC": 36,
+    "ED": 32,
+    "EM": 56,
+    "EMAG": 28,
+    "GA": 60,
+    "NS": 78
   },
   "by_type": {
-    "MCQ": 120,
-    "MSQ": 32,
-    "NAT": 43
+    "MCQ": 233,
+    "MSQ": 50,
+    "NAT": 107
   },
   "by_year": {
+    "2021": 65,
+    "2022": 65,
+    "2023": 65,
     "2024": 65,
     "2025": 65,
     "2026": 65
   },
   "by_gate_2027_status": {
-    "in_syllabus": 195,
-    "out_of_syllabus": 0,
+    "in_syllabus": 389,
+    "out_of_syllabus": 1,
     "partial": 0
   }
 }

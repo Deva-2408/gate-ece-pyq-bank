@@ -1,0 +1,3644 @@
+{
+  "paper_id": "EC-2022-S1",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2022,
+  "set": 1,
+  "organizing_institute": "IIT Kharagpur",
+  "total_marks": 100,
+  "source_manifest_id": "iitm-2027-official-portal",
+  "shared_contexts": [],
+  "questions": [
+    {
+      "id": "EC-2022-S1-Q01",
+      "q_num": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Mr. X speaks _________ Japanese _________ Chinese.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "neither / or"
+        },
+        {
+          "key": "B",
+          "text_md": "either / nor"
+        },
+        {
+          "key": "C",
+          "text_md": "neither / nor"
+        },
+        {
+          "key": "D",
+          "text_md": "also / but"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.verbal.grammar",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 1,
+        "pdf_pages": [
+          1
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q02",
+      "q_num": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "A sum of money is to be distributed among P, Q, R, and S in the\nproportion 5 : 2 : 4 : 3, respectively.\nIf R gets ₹ 1000 more than S, what is the share of Q (in ₹)?",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "500"
+        },
+        {
+          "key": "B",
+          "text_md": "1000"
+        },
+        {
+          "key": "C",
+          "text_md": "1500"
+        },
+        {
+          "key": "D",
+          "text_md": "2000"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "D"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.quantitative.arithmetic",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 1,
+        "pdf_pages": [
+          1
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q03",
+      "q_num": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "A trapezium has vertices marked as P, Q, R and S (in that order anticlockwise).\nThe side PQ is parallel to side SR.\nFurther, it is given that, PQ = 11 cm, QR = 4 cm, RS = 6 cm and SP = 3 cm.\nWhat is the shortest distance between PQ and SR (in cm)?",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1.80"
+        },
+        {
+          "key": "B",
+          "text_md": "2.40"
+        },
+        {
+          "key": "C",
+          "text_md": "4.20"
+        },
+        {
+          "key": "D",
+          "text_md": "5.76"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.quantitative.arithmetic",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 2,
+        "pdf_pages": [
+          2
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q04",
+      "q_num": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "The figure shows a grid formed by a collection of unit squares. The unshaded\nunit square in the grid represents a hole.\nWhat is the maximum number of squares without a “hole in the interior” that\ncan be formed within the 4×4 grid using the unit squares as building blocks?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q04-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q04 (labels_beside_image)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "15"
+        },
+        {
+          "key": "B",
+          "text_md": "20"
+        },
+        {
+          "key": "C",
+          "text_md": "21"
+        },
+        {
+          "key": "D",
+          "text_md": "26"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.spatial.pattern-completion",
+        "secondary_tags": [
+          "GA.quantitative.geometry"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 3,
+        "pdf_pages": [
+          3
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q05",
+      "q_num": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "An art gallery engages a security guard to ensure that the items displayed are\nprotected. The diagram below represents the plan of the gallery where the\nboundary walls are opaque. The location the security guard posted is identified\nsuch that all the inner space (shaded region in the plan) of the gallery is within\nthe line of sight of the security guard.\nIf the security guard does not move around the posted location and has a 360o\nview, which one of the following correctly represents the set of ALL possible\nlocations among the locations P, Q, R and S, where the security guard can be\nposted to watch over the entire inner space of the gallery.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q05-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q05"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "P and Q"
+        },
+        {
+          "key": "B",
+          "text_md": "Q"
+        },
+        {
+          "key": "C",
+          "text_md": "Q and S"
+        },
+        {
+          "key": "D",
+          "text_md": "R and S"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.spatial.pattern-completion",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 4,
+        "pdf_pages": [
+          4
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q06",
+      "q_num": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Mosquitoes pose a threat to human health. Controlling mosquitoes using\nchemicals may have undesired consequences. In Florida, authorities have used\ngenetically modified mosquitoes to control the overall mosquito population. It\nremains to be seen if this novel approach has unforeseen consequences.\nWhich one of the following is the correct logical inference based on the\ninformation in the above passage?",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Using chemicals to kill mosquitoes is better than using genetically modified\nmosquitoes because genetic engineering is dangerous"
+        },
+        {
+          "key": "B",
+          "text_md": "Using genetically modified mosquitoes is better than using chemicals to kill\nmosquitoes because they do not have any side effects"
+        },
+        {
+          "key": "C",
+          "text_md": "Both using genetically modified mosquitoes and chemicals have undesired\nconsequences and can be dangerous"
+        },
+        {
+          "key": "D",
+          "text_md": "Using chemicals to kill mosquitoes may have undesired consequences but it is\nnot clear if using genetically modified mosquitoes has any negative\nconsequence"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "D"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.verbal.reading-comprehension",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 5,
+        "pdf_pages": [
+          5
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q07",
+      "q_num": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Consider the following inequalities.\n(i) 2𝑥−1 > 7\n(ii) 2𝑥−9 < 1\nWhich one of the following expressions below satisfies the above two\ninequalities?",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑥 ≤ −4"
+        },
+        {
+          "key": "B",
+          "text_md": "−4 < 𝑥 ≤ 4"
+        },
+        {
+          "key": "C",
+          "text_md": "4 < 𝑥 < 5"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑥 ≥ 5"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.quantitative.algebra",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 6,
+        "pdf_pages": [
+          6
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q08",
+      "q_num": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Four points P(0,1), Q(0,−3), R(−2,−1), and S(2,−1) represent the vertices\nof a quadrilateral.\nWhat is the area enclosed by the quadrilateral?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q08-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q08 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "4"
+        },
+        {
+          "key": "B",
+          "text_md": "4(cid:3493)2"
+        },
+        {
+          "key": "C",
+          "text_md": "8"
+        },
+        {
+          "key": "D",
+          "text_md": "8√2"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.quantitative.geometry",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 6,
+        "pdf_pages": [
+          6
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q09",
+      "q_num": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "In a class of five students P, Q, R, S and T, only one student is known to have\ncopied in the exam. The disciplinary committee has investigated the situation\nand recorded the statements from the students as given below.\nStatement of P: R has copied in the exam.\nStatement of Q: S has copied in the exam.\nStatement of R: P did not copy in the exam.\nStatement of S: Only one of us is telling the truth.\nStatement of T: R is telling the truth.\nThe investigating team had authentic information that S never lies.\nBased on the information given above, the person who has copied in the exam is",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "R"
+        },
+        {
+          "key": "B",
+          "text_md": "P"
+        },
+        {
+          "key": "C",
+          "text_md": "Q"
+        },
+        {
+          "key": "D",
+          "text_md": "T"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.analytical.logic-deduction",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 7,
+        "pdf_pages": [
+          7
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q10",
+      "q_num": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Consider the following square with the four corners and the\ncenter marked as P, Q, R, S and T respectively.\nLet X, Y and Z represent the following operations:\nX: rotation of the square by 180 degree with respect to the\nS-Q axis.\nY: rotation of the square by 180 degree with respect to the P-R axis.\nZ: rotation of the square by 90 degree clockwise with respect to the axis\nperpendicular, going into the screen and passing through the point T.\nConsider the following three distinct sequences of operation (which are applied\nin the left to right order).\n(1) XYZZ\n(2) XY\n(3) ZZZZ\nWhich one of the following statements is correct as per the information\nprovided above?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q10-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q10 (labels_beside_image)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "The sequence of operations (1) and (2) are equivalent"
+        },
+        {
+          "key": "B",
+          "text_md": "The sequence of operations (1) and (3) are equivalent"
+        },
+        {
+          "key": "C",
+          "text_md": "The sequence of operations (2) and (3) are equivalent"
+        },
+        {
+          "key": "D",
+          "text_md": "The sequence of operations (1), (2) and (3) are equivalent"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "GA",
+        "primary_tag": "GA.spatial.transformations",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 8,
+        "pdf_pages": [
+          8
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q11",
+      "q_num": 11,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Consider the two-dimensional vector field 𝐹⃗(𝑥,𝑦) = 𝑥 𝚤⃗+𝑦 𝚥⃗, where 𝚤⃗ and 𝚥⃗ denote\nthe unit vectors along the 𝑥-axis and the 𝑦-axis, respectively. A contour 𝐶 in the 𝑥-\n𝑦 plane, as shown in the figure, is composed of two horizontal lines connected at the\ntwo ends by two semicircular arcs of unit radius. The contour is traversed in the\ncounter-clockwise sense. The value of the closed path integral\n(cid:3515)𝐹⃗(𝑥,𝑦)⋅(𝑑𝑥 𝚤⃗+𝑑𝑦 𝚥⃗ )\n(cid:3004)\nis _________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q11-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q11"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0"
+        },
+        {
+          "key": "B",
+          "text_md": "1"
+        },
+        {
+          "key": "C",
+          "text_md": "8+2𝜋"
+        },
+        {
+          "key": "D",
+          "text_md": "−1"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.vector-calc.gauss-green-stokes",
+        "secondary_tags": [
+          "EM.vector-calc.line-surface-volume-integrals"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 9,
+        "pdf_pages": [
+          9
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q12",
+      "q_num": 12,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Consider a system of linear equations 𝐴𝑥 =𝑏, where\n1 −√2 3 1\n𝐴 = (cid:3428) (cid:3432), 𝑏 = (cid:4674) (cid:4675).\n−1 √2 −3 3\nThis system of equations admits _________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q12-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q12 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "a unique solution for 𝑥"
+        },
+        {
+          "key": "B",
+          "text_md": "infinitely many solutions for 𝑥"
+        },
+        {
+          "key": "C",
+          "text_md": "no solutions for 𝑥"
+        },
+        {
+          "key": "D",
+          "text_md": "exactly two solutions for 𝑥"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.linear-algebra.linear-equations",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 10,
+        "pdf_pages": [
+          10
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q13",
+      "q_num": 13,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "The current 𝐼 in the circuit shown is ________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q13-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q13"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1.25×10(cid:2879)(cid:2871)A"
+        },
+        {
+          "key": "B",
+          "text_md": "0.75×10(cid:2879)(cid:2871)A"
+        },
+        {
+          "key": "C",
+          "text_md": "−0.5×10(cid:2879)(cid:2871)A"
+        },
+        {
+          "key": "D",
+          "text_md": "1.16×10(cid:2879)(cid:2871)A"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.circuits.node-mesh",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 11,
+        "pdf_pages": [
+          11
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q14",
+      "q_num": 14,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Consider the circuit shown in the figure. The current 𝐼 flowing through the 10 Ω\nresistor is _________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q14-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q14"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 A"
+        },
+        {
+          "key": "B",
+          "text_md": "0 A"
+        },
+        {
+          "key": "C",
+          "text_md": "0.1 A"
+        },
+        {
+          "key": "D",
+          "text_md": "-0.1 A"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.circuits.node-mesh",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 12,
+        "pdf_pages": [
+          12
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q15",
+      "q_num": 15,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "The Fourier transform 𝑋(𝑗𝜔) of the signal\n𝑡\n𝑥(𝑡) =\n(1+𝑡(cid:2870))(cid:2870)\nis _________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q15-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q15 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝜋\n𝜔𝑒(cid:2879)|(cid:3104)|\n2𝑗"
+        },
+        {
+          "key": "B",
+          "text_md": "𝜋\n𝜔𝑒(cid:2879)|(cid:3104)|\n2"
+        },
+        {
+          "key": "C",
+          "text_md": "𝜋\n𝑒(cid:2879)|(cid:3104)|\n2𝑗"
+        },
+        {
+          "key": "D",
+          "text_md": "𝜋\n𝑒(cid:2879)|(cid:3104)|\n2"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.ct-signals.fourier-transform",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 13,
+        "pdf_pages": [
+          13
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q16",
+      "q_num": 16,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Consider a long rectangular bar of direct bandgap p-type semiconductor. The\nequilibrium hole density is 10(cid:2869)(cid:2875) cm3 and the intrinsic carrier concentration is\n10(cid:2869)(cid:2868) cm3. Electron and hole diffusion lengths are 2 𝜇m and 1 𝜇m, respectively.\nThe left side of the bar (𝑥 = 0) is uniformly illuminated with a laser having photon\nenergy greater than the bandgap of the semiconductor. Excess electron-hole pairs\nare generated ONLY at 𝑥 = 0 because of the laser. The steady state electron density\nat 𝑥 = 0 is 10(cid:2869)(cid:2872) cm3 due to laser illumination. Under these conditions and ignoring\nelectric field, the closest approximation (among the given options) of the steady state\nelectron density at 𝑥 = 2 𝜇m, is ___________ .",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0.37×10(cid:2869)(cid:2872) cm3"
+        },
+        {
+          "key": "B",
+          "text_md": "0.63×10(cid:2869)(cid:2871) cm3"
+        },
+        {
+          "key": "C",
+          "text_md": "3.7×10(cid:2869)(cid:2872) cm3"
+        },
+        {
+          "key": "D",
+          "text_md": "10(cid:2871) cm3"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.transport.drift-diffusion",
+        "secondary_tags": [
+          "ED.transport.generation-recombination"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 14,
+        "pdf_pages": [
+          14
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q17",
+      "q_num": 17,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "In a non-degenerate bulk semiconductor with electron density 𝑛 = 10(cid:2869)(cid:2874) cm3, the\nvalue of 𝐸 −𝐸 = 200 meV, where 𝐸 and 𝐸 denote the bottom of the\n(cid:3004) (cid:3007)(cid:3041) (cid:3004) (cid:3007)(cid:3041)\nconduction band energy and electron Fermi level energy, respectively. Assume\nthermal voltage as 26 meV and the intrinsic carrier concentration is 10(cid:2869)(cid:2868) cm3. For\n𝑛 = 0.5×10(cid:2869)(cid:2874) cm3, the closest approximation of the value of (𝐸 −𝐸 ), among\n(cid:3004) (cid:3007)(cid:3041)\nthe given options, is __________.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "226 meV"
+        },
+        {
+          "key": "B",
+          "text_md": "174 meV"
+        },
+        {
+          "key": "C",
+          "text_md": "218 meV"
+        },
+        {
+          "key": "D",
+          "text_md": "182 meV"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.bands.carrier-concentration",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 15,
+        "pdf_pages": [
+          15
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q18",
+      "q_num": 18,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Consider the CMOS circuit shown in the figure (substrates are connected to their\n(cid:3024)\nrespective sources). The gate width (𝑊) to gate length (𝐿) ratios (cid:4672) (cid:4673) of the\n(cid:3013)\ntransistors are as shown. Both the transistors have the same gate oxide capacitance\nper unit area. For the pMOSFET, the threshold voltage is 1 V and the mobility of\ncm2\nholes is 40 . For the nMOSFET, the threshold voltage is 1 V and the mobility\nV.s\ncm2\nof electrons is 300 . The steady state output voltage 𝑉 is ________.\n(cid:3016)\nV.s",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q18-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q18 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "equal to 0 V"
+        },
+        {
+          "key": "B",
+          "text_md": "more than 2 V"
+        },
+        {
+          "key": "C",
+          "text_md": "less than 2 V"
+        },
+        {
+          "key": "D",
+          "text_md": "equal to 2 V"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.junctions.mos-capacitor",
+        "secondary_tags": [
+          "NS.circuits.node-mesh",
+          "ED.transport.mobility-resistivity"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 16,
+        "pdf_pages": [
+          16
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q19",
+      "q_num": 19,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Consider the 2-bit multiplexer (MUX) shown in the figure. For OUTPUT to be the\nXOR of C and D, the values for 𝐴 , 𝐴 , 𝐴 , and 𝐴 are ____________.\n(cid:2868) (cid:2869) (cid:2870) (cid:2871)",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q19-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q19"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝐴 = 0, 𝐴 = 0, 𝐴 = 1, 𝐴 = 1\n(cid:2868) (cid:2869) (cid:2870) (cid:2871)"
+        },
+        {
+          "key": "B",
+          "text_md": "𝐴 = 1, 𝐴 = 0, 𝐴 = 1, 𝐴 = 0\n(cid:2868) (cid:2869) (cid:2870) (cid:2871)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝐴 = 0, 𝐴 = 1, 𝐴 = 1, 𝐴 = 0\n(cid:2868) (cid:2869) (cid:2870) (cid:2871)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝐴 = 1, 𝐴 = 1, 𝐴 = 0, 𝐴 = 0\n(cid:2868) (cid:2869) (cid:2870) (cid:2871)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "DC",
+        "primary_tag": "DC.combinational.mux-demux-decoders",
+        "secondary_tags": [
+          "DC.combinational.boolean-kmap"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 17,
+        "pdf_pages": [
+          17
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q20",
+      "q_num": 20,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "The ideal long channel nMOSFET and pMOSFET devices shown in the circuits\nhave threshold voltages of 1 V and −1 V, respectively. The MOSFET substrates are\nconnected to their respective sources. Ignore leakage currents and assume that the\ncapacitors are initially discharged. For the applied voltages as shown, the steady\nstate voltages are _________________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q20-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q20"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑉 = 5 V, 𝑉 = 5 V\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑉 = 5 V, 𝑉 = 4 V\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑉 = 4 V, 𝑉 =5 V\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑉 = 4 V, 𝑉 =−5 V\n(cid:2869) (cid:2870)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.junctions.mosfet-physics",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 18,
+        "pdf_pages": [
+          18
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q21",
+      "q_num": 21,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "Consider a closed-loop control system with unity negative feedback and 𝐾𝐺(𝑠) in\nthe forward path, where the gain 𝐾 = 2. The complete Nyquist plot of the transfer\nfunction 𝐺(𝑠) is shown in the figure. Note that the Nyquist contour has been chosen\nto have the clockwise sense. Assume 𝐺(𝑠) has no poles on the closed right-half of\nthe complex plane. The number of poles of the closed-loop transfer function in the\nclosed right-half of the complex plane is ___________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q21-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q21"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0"
+        },
+        {
+          "key": "B",
+          "text_md": "1"
+        },
+        {
+          "key": "C",
+          "text_md": "2"
+        },
+        {
+          "key": "D",
+          "text_md": "3"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CS",
+        "primary_tag": "CS.freq-domain.nyquist-plot",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 19,
+        "pdf_pages": [
+          19
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q22",
+      "q_num": 22,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "The root-locus plot of a closed-loop system with unity negative feedback and\ntransfer function 𝐾𝐺(𝑠) in the forward path is shown in the figure. Note that 𝐾 is\nvaried from 0 to ∞.\nSelect the transfer function 𝐺(𝑠) that results in the root-locus plot of the closed-loop\nsystem as shown in the figure.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q22-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q22 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1\n𝐺(𝑠) =\n(𝑠+1)(cid:2873)"
+        },
+        {
+          "key": "B",
+          "text_md": "1\n𝐺(𝑠) =\n𝑠(cid:2873) +1"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑠−1\n𝐺(𝑠) =\n(𝑠+1)(cid:2874)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑠+1\n𝐺(𝑠) =\n𝑠(cid:2874) +1"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CS",
+        "primary_tag": "CS.stability.root-locus",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 20,
+        "pdf_pages": [
+          20
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q23",
+      "q_num": 23,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "The frequency response 𝐻(𝑓) of a linear time-invariant system has magnitude as\nshown in the figure.\nStatement I: The system is necessarily a pure delay system for inputs which are\nbandlimited to −𝛼 ≤ 𝑓 ≤ 𝛼.\nStatement II: For any wide-sense stationary input process with power spectral\ndensity 𝑆 (𝑓), the output power spectral density 𝑆 (𝑓) obeys 𝑆 (𝑓) = 𝑆 (𝑓) for\n(cid:3025) (cid:3026) (cid:3026) (cid:3025)\n−𝛼 ≤ 𝑓 ≤ 𝛼.\nWhich one of the following combinations is true?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q23-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q23"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Statement I is correct, Statement II is correct"
+        },
+        {
+          "key": "B",
+          "text_md": "Statement I is correct, Statement II is incorrect"
+        },
+        {
+          "key": "C",
+          "text_md": "Statement I is incorrect, Statement II is correct"
+        },
+        {
+          "key": "D",
+          "text_md": "Statement I is incorrect, Statement II is incorrect"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CM",
+        "primary_tag": "CM.random.autocorrelation-psd",
+        "secondary_tags": [
+          "NS.lti.poles-zeros-stability",
+          "NS.ct-signals.nyquist-sampling-reconstruction"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 21,
+        "pdf_pages": [
+          21
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q24",
+      "q_num": 24,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 1,
+      "negative_marks": 0.3333,
+      "negative_fraction": "1/3",
+      "shared_context_id": null,
+      "stem_md": "In a circuit, there is a series connection of an ideal resistor and an ideal capacitor.\nThe conduction current (in Amperes) through the resistor is 2sin(𝑡+𝜋/2).\nThe displacement current (in Amperes) through the capacitor is _________.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "2sin(𝑡)"
+        },
+        {
+          "key": "B",
+          "text_md": "2sin(𝑡+𝜋)"
+        },
+        {
+          "key": "C",
+          "text_md": "2sin(𝑡+𝜋/2)"
+        },
+        {
+          "key": "D",
+          "text_md": "0"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EMAG",
+        "primary_tag": "EMAG.maxwell.differential-integral-forms",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 22,
+        "pdf_pages": [
+          22
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q25",
+      "q_num": 25,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider the following partial differential equation (PDE)\n𝜕(cid:2870)𝑓(𝑥,𝑦) 𝜕(cid:2870)𝑓(𝑥,𝑦)\n𝑎 +𝑏 = 𝑓(𝑥,𝑦),\n𝜕𝑥(cid:2870) 𝜕𝑦(cid:2870)\nwhere 𝑎 and 𝑏 are distinct positive real numbers. Select the combination(s) of values\nof the real parameters 𝜉 and 𝜂 such that 𝑓(𝑥,𝑦) = 𝑒((cid:3093)(cid:3051)(cid:2878) ) is a solution of the\ngiven PDE.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q25-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q25 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "1 1\n𝜉 = , 𝜂 =\n√2𝑎 √2𝑏"
+        },
+        {
+          "key": "B",
+          "text_md": "1\n𝜉 = , 𝜂 = 0\n√𝑎"
+        },
+        {
+          "key": "C",
+          "text_md": "𝜉 = 0 , 𝜂 = 0"
+        },
+        {
+          "key": "D",
+          "text_md": "1 1\n𝜉 = , 𝜂 =\n√𝑎 √𝑏"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A",
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.ode-pde.linear-ode",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 23,
+        "pdf_pages": [
+          23
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q26",
+      "q_num": 26,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "An ideal OPAMP circuit with a sinusoidal input is shown in the figure. The 3 dB\nfrequency is the frequency at which the magnitude of the voltage gain decreases by\n3 dB from the maximum value. Which of the options is/are correct?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q26-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q26 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "The circuit is a low pass filter."
+        },
+        {
+          "key": "B",
+          "text_md": "The circuit is a high pass filter."
+        },
+        {
+          "key": "C",
+          "text_md": "The 3 dB frequency is 1000 rad/s."
+        },
+        {
+          "key": "D",
+          "text_md": "(cid:2869)(cid:2868)(cid:2868)(cid:2868)\nThe 3 dB frequency is rad/s.\n(cid:2871)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B",
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "AC",
+        "primary_tag": "AC.opamp.inverting-noninverting-summer",
+        "secondary_tags": [
+          "AC.amplifiers.small-signal-analysis"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 24,
+        "pdf_pages": [
+          24
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q27",
+      "q_num": 27,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Select the Boolean function(s) equivalent to 𝑥+𝑦𝑧, where 𝑥,𝑦, and 𝑧 are Boolean\nvariables, and + denotes logical OR operation.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑥+𝑧+𝑥𝑦"
+        },
+        {
+          "key": "B",
+          "text_md": "(𝑥+𝑦)(𝑥+𝑧)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑥+𝑥𝑦+𝑦𝑧"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑥+𝑥𝑧+𝑥𝑦"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B",
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "DC",
+        "primary_tag": "DC.combinational.boolean-kmap",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 25,
+        "pdf_pages": [
+          25
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q28",
+      "q_num": 28,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Select the correct statement(s) regarding CMOS implementation of NOT gates.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Noise Margin High (𝑁𝑀 ) is always equal to the Noise Margin Low (𝑁𝑀 ),\n(cid:3009) (cid:3013)\nirrespective of the sizing of transistors."
+        },
+        {
+          "key": "B",
+          "text_md": "Dynamic power consumption during switching is zero."
+        },
+        {
+          "key": "C",
+          "text_md": "For a logical high input under steady state, the nMOSFET is in the linear regime of\noperation."
+        },
+        {
+          "key": "D",
+          "text_md": "Mobility of electrons never influences the switching speed of the NOT gate."
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "DC",
+        "primary_tag": "DC.combinational.static-cmos-gates",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 25,
+        "pdf_pages": [
+          25
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q29",
+      "q_num": 29,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Let 𝐻(𝑋) denote the entropy of a discrete random variable 𝑋 taking 𝐾 possible\ndistinct real values. Which of the following statements is/are necessarily true?",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝐻(𝑋) ≤ log 𝐾 bits\n(cid:2870)"
+        },
+        {
+          "key": "B",
+          "text_md": "𝐻(𝑋) ≤ 𝐻(2𝑋)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝐻(𝑋) ≤ 𝐻(𝑋(cid:2870))"
+        },
+        {
+          "key": "D",
+          "text_md": "𝐻(𝑋) ≤ 𝐻(2(cid:3025))"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A",
+          "B",
+          "D"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CM",
+        "primary_tag": "CM.info-theory.entropy",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 26,
+        "pdf_pages": [
+          26
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q30",
+      "q_num": 30,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider the following wave equation,\n𝜕(cid:2870)𝑓(𝑥,𝑡) 𝜕(cid:2870)𝑓(𝑥,𝑡)\n= 10000\n𝜕𝑡(cid:2870) 𝜕𝑥(cid:2870)\nWhich of the given options is/are solution(s) to the given wave equation?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q30-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q30 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑒(cid:2879)((cid:3051)(cid:2879)(cid:2869)(cid:2868)(cid:2868)(cid:3047))(cid:3118) +𝑒(cid:2879)((cid:3051)(cid:2878)(cid:2869)(cid:2868)(cid:2868)(cid:3047))(cid:3118)\n𝑓(𝑥,𝑡) ="
+        },
+        {
+          "key": "B",
+          "text_md": "𝑓(𝑥,𝑡) = 𝑒(cid:2879)((cid:3051)(cid:2879)(cid:2869)(cid:2868)(cid:2868)(cid:3047)) + 0.5𝑒(cid:2879)((cid:3051)(cid:2878)(cid:2869)(cid:2868)(cid:2868)(cid:2868)(cid:3047))"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑓(𝑥,𝑡) = 𝑒(cid:2879)((cid:3051)(cid:2879)(cid:2869)(cid:2868)(cid:2868)(cid:3047)) + sin(𝑥 + 100𝑡)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑓(𝑥,𝑡) = 𝑒(cid:3037)(cid:2869)(cid:2868)(cid:2868)(cid:3095)((cid:2879)(cid:2869)(cid:2868)(cid:2868)(cid:3051)(cid:2878)(cid:3047)) +𝑒(cid:3037)(cid:2869)(cid:2868)(cid:2868)(cid:3095)((cid:2869)(cid:2868)(cid:2868)(cid:3051)(cid:2878)(cid:3047))"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A",
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EMAG",
+        "primary_tag": "EMAG.waves.uniform-plane-waves",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 26,
+        "pdf_pages": [
+          26
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q31",
+      "q_num": 31,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "The bar graph shows the frequency of the number of wickets taken in a match by a\nbowler in her career. For example, in 17 of her matches, the bowler has taken 5\nwickets each. The median number of wickets taken by the bowler in a match\nis __________ (rounded off to one decimal place).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q31-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q31"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 4.0,
+            "max": 4.0
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.probability.mean-variance",
+        "secondary_tags": [
+          "EM.probability.random-variables-distributions"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 27,
+        "pdf_pages": [
+          27
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q32",
+      "q_num": 32,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "A simple closed path 𝐶 in the complex plane is shown in the figure. If\n2(cid:3053)\n(cid:3515) 𝑑𝑧 = −𝑖𝜋𝐴,\n𝑧(cid:2870) −1\n(cid:3004)\nwhere 𝑖 =√−1, then the value of 𝐴 is ______ (rounded off to two decimal places).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q32-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q32 (heavy_2d_math)"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 0.5,
+            "max": 0.5
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.complex.cauchy-integral",
+        "secondary_tags": [
+          "EM.complex.laurent-residue"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 28,
+        "pdf_pages": [
+          28
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q33",
+      "q_num": 33,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Let 𝑥 (𝑡) = 𝑒(cid:2879)(cid:3047)𝑢(𝑡) and 𝑥 (𝑡) = 𝑢(𝑡)−𝑢(𝑡−2), where 𝑢(⋅) denotes the unit step\n(cid:2869) (cid:2870)\nfunction.\nIf 𝑦(𝑡) denotes the convolution of 𝑥 (𝑡) and 𝑥 (𝑡), then lim 𝑦(𝑡) = _________\n(cid:2869) (cid:2870)\n(cid:3047)→(cid:2998)\n(rounded off to one decimal place).",
+      "figures": [],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 0.0,
+            "max": 0.0
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.lti.convolution",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 28,
+        "pdf_pages": [
+          28
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q34",
+      "q_num": 34,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "An ideal MOS capacitor (p-type semiconductor) is shown in the figure. The MOS\ncapacitor is under strong inversion with 𝑉 = 2 V. The corresponding inversion\n(cid:3008)\ncharge density (𝑄 ) is 2.2 𝜇C/cm2. Assume oxide capacitance per unit area as\n(cid:3010)(cid:3015)\n𝐶 = 1.7 𝜇F/cm2. For 𝑉 = 4 V, the value of 𝑄 is ______ 𝜇C/cm2 (rounded off\n(cid:3016)(cid:3025) (cid:3008) (cid:3010)(cid:3015)\nto one decimal place).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q34-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q34"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 5.5,
+            "max": 5.7
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.junctions.mos-capacitor",
+        "secondary_tags": [
+          "ED.bands.intrinsic-extrinsic"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 29,
+        "pdf_pages": [
+          29
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q35",
+      "q_num": 35,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 1,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "A symbol stream contains alternate QPSK and 16-QAM symbols. If symbols from\nthis stream are transmitted at the rate of 1 mega-symbols per second, the raw\n(uncoded) data rate is _______ mega-bits per second (rounded off to one decimal\nplace).",
+      "figures": [],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 2.99,
+            "max": 3.01
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CM",
+        "primary_tag": "CM.digital.ask-psk-fsk-qam",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 29,
+        "pdf_pages": [
+          29
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q36",
+      "q_num": 36,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "The function 𝑓(𝑥) = 8log 𝑥 − 𝑥(cid:2870) + 3 attains its minimum over the interval\n(cid:2915)\n[1,𝑒] at 𝑥 = _________.\n(Here log 𝑥 is the natural logarithm of 𝑥.)\n(cid:2915)",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q36-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q36 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "2"
+        },
+        {
+          "key": "B",
+          "text_md": "1"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑒"
+        },
+        {
+          "key": "D",
+          "text_md": "1+𝑒\n2"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.calculus.maxima-minima",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 30,
+        "pdf_pages": [
+          30
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q37",
+      "q_num": 37,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Let 𝛼, 𝛽 be two non-zero real numbers and 𝑣 , 𝑣 be two non-zero real vectors of\n(cid:2869) (cid:2870)\nsize 3×1. Suppose that 𝑣 and 𝑣 satisfy 𝑣(cid:3021)𝑣 = 0, 𝑣(cid:3021)𝑣 = 1, and\n(cid:2869) (cid:2870) (cid:2869) (cid:2870) (cid:2869) (cid:2869)\n𝑣(cid:3021)𝑣 = 1. Let 𝐴 be the 3×3 matrix given by:\n(cid:2870) (cid:2870)\n𝐴 = 𝛼𝑣 𝑣(cid:3021) +𝛽𝑣 𝑣(cid:3021)\n(cid:2869) (cid:2869) (cid:2870) (cid:2870)\nThe eigenvalues of 𝐴 are __________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q37-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q37 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "0, 𝛼, 𝛽"
+        },
+        {
+          "key": "B",
+          "text_md": "0, 𝛼+𝛽, 𝛼−𝛽"
+        },
+        {
+          "key": "C",
+          "text_md": "𝛼+𝛽\n0, , (cid:3493)𝛼𝛽\n2"
+        },
+        {
+          "key": "D",
+          "text_md": "0, 0, (cid:3493)𝛼(cid:2870) +𝛽(cid:2870)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.linear-algebra.eigenvalues-eigenvectors",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 30,
+        "pdf_pages": [
+          30,
+          31
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q38",
+      "q_num": 38,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "For the circuit shown, the locus of the impedance 𝑍(𝑗𝜔) is plotted as 𝜔 increases\nfrom zero to infinity. The values of 𝑅 and 𝑅 are:\n(cid:2869) (cid:2870)",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q38-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q38"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑅 = 2 kΩ, 𝑅 = 3 kΩ\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑅 = 5 kΩ, 𝑅 = 2 kΩ\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑅 = 5 kΩ, 𝑅 = 2.5 kΩ\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑅 = 2 kΩ, 𝑅 = 5 kΩ\n(cid:2869) (cid:2870)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.circuits.node-mesh",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 31,
+        "pdf_pages": [
+          31
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q39",
+      "q_num": 39,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Consider the circuit shown in the figure with input 𝑉(𝑡) in volts. The sinusoidal\nsteady state current 𝐼(𝑡) flowing through the circuit is shown graphically (where 𝑡 is\nin seconds). The circuit element 𝑍 can be ________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q39-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q39 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "a capacitor of 1 F"
+        },
+        {
+          "key": "B",
+          "text_md": "an inductor of 1 H"
+        },
+        {
+          "key": "C",
+          "text_md": "a capacitor of √3 F"
+        },
+        {
+          "key": "D",
+          "text_md": "an inductor of √3 H"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.transients.rl-rc-rlc",
+        "secondary_tags": [
+          "NS.circuits.node-mesh"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 32,
+        "pdf_pages": [
+          32
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q40",
+      "q_num": 40,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Consider an ideal long channel nMOSFET (enhancement-mode) with gate length\n10 µm and width 100 µm. The product of electron mobility (µ ) and oxide\n(cid:3041)\ncapacitance per unit area (𝐶 ) is µ 𝐶 = 1 mA/V2. The threshold voltage of the\n(cid:3016)(cid:3025) (cid:3041) (cid:3016)(cid:3025)\ntransistor is 1 V. For a gate-to-source voltage 𝑉 = [2−sin(2𝑡)] V and drain-to-\n(cid:3008)(cid:3020)\nsource voltage 𝑉 = 1 V (substrate connected to the source), the maximum value\n(cid:3005)(cid:3020)\nof the drain-to-source current is ________.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "40 mA"
+        },
+        {
+          "key": "B",
+          "text_md": "20 mA"
+        },
+        {
+          "key": "C",
+          "text_md": "15 mA"
+        },
+        {
+          "key": "D",
+          "text_md": "5 mA"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.junctions.mosfet-physics",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 33,
+        "pdf_pages": [
+          33
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q41",
+      "q_num": 41,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "For the following circuit with an ideal OPAMP, the difference between the maximum\nand the minimum values of the capacitor voltage (𝑉) is __________.\n(cid:3030)",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q41-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q41"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "15 V"
+        },
+        {
+          "key": "B",
+          "text_md": "27 V"
+        },
+        {
+          "key": "C",
+          "text_md": "13 V"
+        },
+        {
+          "key": "D",
+          "text_md": "14 V"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "AC",
+        "primary_tag": "AC.opamp.inverting-noninverting-summer",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 34,
+        "pdf_pages": [
+          34
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q42",
+      "q_num": 42,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "A circuit with an ideal OPAMP is shown. The Bode plot for the magnitude (in dB)\nof the gain transfer function (𝐴 (𝑗𝜔) = 𝑉 (𝑗𝜔)/𝑉 (𝑗𝜔)) of the circuit is also\n(cid:3023) (cid:3042)(cid:3048)(cid:3047) (cid:3036)(cid:3041)\nprovided (here, 𝜔 is the angular frequency in rad/s). The values of 𝑅 and 𝐶 are\n____________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q42-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q42"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑅 = 3 kΩ, 𝐶 = 1 𝜇F"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑅 = 1 kΩ, 𝐶 = 3 𝜇F"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑅 = 4 kΩ, 𝐶 = 1 𝜇F"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑅 = 3 kΩ, 𝐶 = 2 𝜇F"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "AC",
+        "primary_tag": "AC.opamp.active-filters",
+        "secondary_tags": [
+          "CS.freq-domain.bode-plot"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 35,
+        "pdf_pages": [
+          35
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q43",
+      "q_num": 43,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "For the circuit shown, the clock frequency is 𝑓 and the duty cycle is 25%. For the\n(cid:2868)\nsignal at the Q output of the Flip-Flop, _______.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q43-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q43"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "frequency is 𝑓 /4 and duty cycle is 50%\n(cid:2868)"
+        },
+        {
+          "key": "B",
+          "text_md": "frequency is 𝑓 /4 and duty cycle is 25%\n(cid:2868)"
+        },
+        {
+          "key": "C",
+          "text_md": "frequency is 𝑓 /2 and duty cycle is 50%\n(cid:2868)"
+        },
+        {
+          "key": "D",
+          "text_md": "frequency is 𝑓 and duty cycle is 25%\n(cid:2868)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "DC",
+        "primary_tag": "DC.sequential.counters-shift-registers",
+        "secondary_tags": [
+          "DC.sequential.latches-flip-flops"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 36,
+        "pdf_pages": [
+          36
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q44",
+      "q_num": 44,
+      "section": "EC",
+      "type": "MCQ",
+      "marks": 2,
+      "negative_marks": 0.6667,
+      "negative_fraction": "2/3",
+      "shared_context_id": null,
+      "stem_md": "Consider an even polynomial 𝑝(𝑠) given by\n𝑝(𝑠) = 𝑠(cid:2872) +5𝑠(cid:2870) +4+𝐾 ,\nwhere 𝐾 is an unknown real parameter. The complete range of 𝐾 for which 𝑝(𝑠) has\nall its roots on the imaginary axis is ________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q44-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q44 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "9\n−4 ≤ 𝐾 ≤\n4"
+        },
+        {
+          "key": "B",
+          "text_md": "9\n−3 ≤ 𝐾 ≤\n2"
+        },
+        {
+          "key": "C",
+          "text_md": "5\n−6 ≤ 𝐾 ≤\n4"
+        },
+        {
+          "key": "D",
+          "text_md": "−5 ≤ 𝐾 ≤ 0"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CS",
+        "primary_tag": "CS.stability.routh-hurwitz",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 37,
+        "pdf_pages": [
+          37
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q45",
+      "q_num": 45,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider the following series:\n(cid:2998)\n𝑛(cid:3031)\n(cid:3533)\n𝑐(cid:3041)\n(cid:3041)(cid:2880)(cid:2869)\nFor which of the following combinations of 𝑐,𝑑 values does this series converge?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q45-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q45 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑐 = 1, 𝑑 = −1"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑐 = 2, 𝑑 = 1"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑐 = 0.5, 𝑑 = −10"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑐 = 1, 𝑑 = −2"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "B",
+          "D"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.calculus.taylor-series",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 38,
+        "pdf_pages": [
+          38
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q46",
+      "q_num": 46,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "The outputs of four systems (𝑆 , 𝑆 , 𝑆 , and 𝑆 ) corresponding to the input signal\n(cid:2869) (cid:2870) (cid:2871) (cid:2872)\nsin(𝑡), for all time 𝑡, are shown in the figure.\nBased on the given information, which of the four systems is/are definitely NOT\nLTI (linear and time-invariant)?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q46-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q46"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑆\n(cid:2869)"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑆\n(cid:2870)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑆\n(cid:2871)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑆\n(cid:2872)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "C",
+          "D"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.lti.poles-zeros-stability",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 39,
+        "pdf_pages": [
+          39
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q47",
+      "q_num": 47,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Select the CORRECT statement(s) regarding semiconductor devices.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "Electrons and holes are of equal density in an intrinsic semiconductor at equilibrium."
+        },
+        {
+          "key": "B",
+          "text_md": "Collector region is generally more heavily doped than Base region in a BJT."
+        },
+        {
+          "key": "C",
+          "text_md": "Total current is spatially constant in a two terminal electronic device in dark under\nsteady state condition."
+        },
+        {
+          "key": "D",
+          "text_md": "Mobility of electrons always increases with temperature in Silicon beyond 300 K."
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A",
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.bands.intrinsic-extrinsic",
+        "secondary_tags": [
+          "ED.transport.mobility-resistivity",
+          "AC.amplifiers.bjt-mosfet-biasing"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 40,
+        "pdf_pages": [
+          40
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q48",
+      "q_num": 48,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "A state transition diagram with states 𝐴,𝐵, and 𝐶, and transition probabilities\n𝑝 ,𝑝 ,…,𝑝 is shown in the figure (e.g., 𝑝 denotes the probability of transition from\n(cid:2869) (cid:2870) (cid:2875) (cid:2869)\nstate 𝐴 to 𝐵). For this state diagram, select the statement(s) which is/are universally\ntrue.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q48-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q48"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "p₂ + p₃ = p₅ + p₆"
+        },
+        {
+          "key": "B",
+          "text_md": "p₁ + p₃ = p₄ + p₆"
+        },
+        {
+          "key": "C",
+          "text_md": "p₁ + p₄ + p₇ = 1"
+        },
+        {
+          "key": "D",
+          "text_md": "p₂ + p₅ + p₇ = 1"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A",
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.probability.bayes-conditional",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 41,
+        "pdf_pages": [
+          41
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q49",
+      "q_num": 49,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider a Boolean gate (D) where the output 𝑌 is related to the inputs 𝐴 and 𝐵 as,\n𝑌 = 𝐴+𝐵(cid:3364), where + denotes logical OR operation. The Boolean inputs ‘0’ and ‘1’\nare also available separately. Using instances of only D gates and inputs ‘0’ and ‘1’,\n__________ (select the correct option(s)).",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "NAND logic can be implemented"
+        },
+        {
+          "key": "B",
+          "text_md": "OR logic cannot be implemented"
+        },
+        {
+          "key": "C",
+          "text_md": "NOR logic can be implemented"
+        },
+        {
+          "key": "D",
+          "text_md": "AND logic cannot be implemented"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A",
+          "C"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "DC",
+        "primary_tag": "DC.combinational.boolean-kmap",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 42,
+        "pdf_pages": [
+          42
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q50",
+      "q_num": 50,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Two linear time-invariant systems with transfer functions\n10 10\n𝐺 (𝑠) = and 𝐺 (𝑠) =\n(cid:2869) 𝑠(cid:2870) +𝑠+1 (cid:2870) 𝑠(cid:2870) + 𝑠√10+10\nhave unit step responses 𝑦 (𝑡) and 𝑦 (𝑡), respectively. Which of the following\n(cid:2869) (cid:2870)\nstatements is/are true?",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q50-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q50 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑦 (𝑡) and 𝑦 (𝑡) have the same percentage peak overshoot.\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑦 (𝑡) and 𝑦 (𝑡) have the same steady-state value.\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑦 (𝑡) and 𝑦 (𝑡) have the same damped frequency of oscillation.\n(cid:2869) (cid:2870)"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑦 (𝑡) and 𝑦 (𝑡) have the same 2% settling time.\n(cid:2869) (cid:2870)"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CS",
+        "primary_tag": "CS.time-domain.transient-response",
+        "secondary_tags": [
+          "NS.lti.poles-zeros-stability"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 42,
+        "pdf_pages": [
+          42
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q51",
+      "q_num": 51,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider an FM broadcast that employs the pre-emphasis filter with frequency\nresponse\n(cid:3037)(cid:3104)\n𝐻 (𝜔) = 1+ ,\n(cid:3043)(cid:3032)\n(cid:3104)\n(cid:3116)\nwhere 𝜔 = 10(cid:2872) rad/sec.\n(cid:2868)\nFor the network shown in the figure to act as a corresponding de-emphasis filter, the\nappropriate pair(s) of (𝑅,𝐶) values is/are ________.",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q51-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q51 (heavy_2d_math)"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "𝑅 = 1 𝑘Ω, 𝐶 = 0.1 𝜇𝐹"
+        },
+        {
+          "key": "B",
+          "text_md": "𝑅 = 2 𝑘Ω, 𝐶 = 1 𝜇𝐹"
+        },
+        {
+          "key": "C",
+          "text_md": "𝑅 = 1 𝑘Ω, 𝐶 = 2 𝜇𝐹"
+        },
+        {
+          "key": "D",
+          "text_md": "𝑅 = 2 𝑘Ω, 𝐶 = 0.5 𝜇𝐹"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": [
+          "A"
+        ],
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CM",
+        "primary_tag": "CM.analog.fm-pm-angle-mod",
+        "secondary_tags": [
+          "NS.circuits.node-mesh"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 43,
+        "pdf_pages": [
+          43
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q52",
+      "q_num": 52,
+      "section": "EC",
+      "type": "MSQ",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "A waveguide consists of two infinite parallel plates (perfect conductors) at a\nseparation of 10(cid:2879)(cid:2872) cm, with air as the dielectric. Assume the speed of light in air to\nbe 3×10(cid:2876) m/s. The frequency/frequencies of TM waves which can propagate in\nthis waveguide is/are _______.",
+      "figures": [],
+      "options": [
+        {
+          "key": "A",
+          "text_md": "6×10(cid:2869)(cid:2873) Hz"
+        },
+        {
+          "key": "B",
+          "text_md": "0.5×10(cid:2869)(cid:2870) Hz"
+        },
+        {
+          "key": "C",
+          "text_md": "8×10(cid:2869)(cid:2872) Hz"
+        },
+        {
+          "key": "D",
+          "text_md": "1×10(cid:2869)(cid:2871) Hz"
+        }
+      ],
+      "answer_key": {
+        "marks_to_all": true,
+        "choices": null,
+        "nat_ranges": null,
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EMAG",
+        "primary_tag": "EMAG.guided.rectangular-circular-waveguide",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 44,
+        "pdf_pages": [
+          44
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q53",
+      "q_num": 53,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "The value of the integral\n(cid:3509)3(𝑥(cid:2870) + 𝑦(cid:2870))𝑑𝑥𝑑𝑦,\n(cid:3005)\nwhere 𝐷 is the shaded triangular region shown in the diagram, is _____ (rounded off\nto the nearest integer).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q53-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q53"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 512,
+            "max": 512
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EM",
+        "primary_tag": "EM.calculus.definite-improper-integrals",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 45,
+        "pdf_pages": [
+          45
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q54",
+      "q_num": 54,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "A linear 2-port network is shown in Fig. (a). An ideal DC voltage source of 10 V is\nconnected across Port 1. A variable resistance 𝑅 is connected across Port 2. As 𝑅 is\nvaried, the measured voltage and current at Port 2 is shown in Fig. (b) as a 𝑉 versus\n(cid:2870)\n−𝐼 plot. Note that for 𝑉 = 5 V, 𝐼 = 0 mA, and for 𝑉 = 4 V, 𝐼 = −4 mA.\n(cid:2870) (cid:2870) (cid:2870) (cid:2870) (cid:2870)\nWhen the variable resistance 𝑅 at Port 2 is replaced by the load shown in Fig. (c),\nthe current 𝐼 is _______ mA (rounded off to one decimal place).\n(cid:2870)\n(a)\n(b) (c)",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q54-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q54 (labels_beside_image)"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 3.9,
+            "max": 4.1
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.circuits.thevenin-norton",
+        "secondary_tags": [
+          "NS.transients.two-port-networks"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 46,
+        "pdf_pages": [
+          46
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q55",
+      "q_num": 55,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "For a vector 𝒙(cid:3365) = (cid:3427)𝑥[0],𝑥[1],…,𝑥[7](cid:3431), the 8-point discrete Fourier transform (DFT)\nis denoted by 𝑿(cid:3365) = 𝐷𝐹𝑇(𝒙(cid:3365)) = (cid:3427)𝑋[0],𝑋[1],…,𝑋[7](cid:3431), where\n(cid:2875)\n2𝜋\n𝑋[𝑘] = (cid:3533)𝑥[𝑛] exp (cid:3436)−𝑗 𝑛𝑘(cid:3440).\n8\n(cid:3041)(cid:2880)(cid:2868)\nHere, 𝑗 = √−1. If 𝒙(cid:3365) = [1,0,0,0,2,0,0,0] and 𝒚(cid:3365) =𝐷𝐹𝑇(cid:3435)𝐷𝐹𝑇(𝒙(cid:3365))(cid:3439), then the value\nof 𝑦[0] is _________ (rounded off to one decimal place).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q55-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q55 (heavy_2d_math)"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 7.9,
+            "max": 8.1
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.dt-signals.dft",
+        "secondary_tags": [
+          "NS.ct-signals.fourier-transform"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 47,
+        "pdf_pages": [
+          47
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q56",
+      "q_num": 56,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "A p-type semiconductor with zero electric field is under illumination (low level\ninjection) in steady state condition. Excess minority carrier density is zero at\n𝑥 = ±2𝑙 , where 𝑙 = 10(cid:2879)(cid:2872) cm is the diffusion length of electrons. Assume\n(cid:3041) (cid:3041)\nelectronic charge, 𝑞 = −1.6×10(cid:2879)(cid:2869)(cid:2877) C. The profiles of photo-generation rate of\ncarriers and the recombination rate of excess minority carriers (𝑅) are shown. Under\nthese conditions, the magnitude of the current density due to the photo-generated\nelectrons at 𝑥 = +2𝑙 is _________ mA/cm2 (rounded off to two decimal places).\n(cid:3041)",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q56-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q56"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 0.57,
+            "max": 0.61
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "ED",
+        "primary_tag": "ED.transport.generation-recombination",
+        "secondary_tags": [
+          "ED.transport.drift-diffusion",
+          "ED.bands.intrinsic-extrinsic"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 47,
+        "pdf_pages": [
+          47
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q57",
+      "q_num": 57,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "A circuit and the characteristics of the diode (D) in it are shown. The ratio of the\n(cid:3105)(cid:3023)\nminimum to the maximum small signal voltage gain (cid:3290)(cid:3296)(cid:3295) is ________ (rounded\n(cid:3105)(cid:3023)\n(cid:3284)(cid:3289)\noff to two decimal places).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q57-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q57 (heavy_2d_math)"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 0.7,
+            "max": 0.8
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "AC",
+        "primary_tag": "AC.amplifiers.small-signal-analysis",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 48,
+        "pdf_pages": [
+          48
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q58",
+      "q_num": 58,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider the circuit shown with an ideal OPAMP. The output voltage 𝑉 is\n(cid:2868)\n__________V (rounded off to two decimal places).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q58-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q58"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": -0.55,
+            "max": -0.45
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "AC",
+        "primary_tag": "AC.opamp.inverting-noninverting-summer",
+        "secondary_tags": [
+          "NS.circuits.node-mesh"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 48,
+        "pdf_pages": [
+          48
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q59",
+      "q_num": 59,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider the circuit shown with an ideal long channel nMOSFET (enhancement-\nmode, substrate is connected to the source). The transistor is appropriately biased in\nthe saturation region with 𝑉 and 𝑉 such that it acts as a linear amplifier. 𝑣 is the\n(cid:3008)(cid:3008) (cid:3005)(cid:3005) (cid:3036)\nsmall-signal ac input voltage. 𝑣 and 𝑣 represent the small-signal voltages at the\n(cid:3002) (cid:3003)\n(cid:3049)\nnodes A and B, respectively. The value of (cid:3250) is ________ (rounded off to one\n(cid:3049)\n(cid:3251)\ndecimal place).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q59-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q59 (heavy_2d_math)"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": -2.1,
+            "max": -1.9
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "AC",
+        "primary_tag": "AC.amplifiers.small-signal-analysis",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 49,
+        "pdf_pages": [
+          49
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q60",
+      "q_num": 60,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "The block diagram of a closed-loop control system is shown in the figure. 𝑅(𝑠), 𝑌(𝑠),\nand 𝐷(𝑠) are the Laplace transforms of the time-domain signals 𝑟(𝑡), 𝑦(𝑡), and 𝑑(𝑡),\nrespectively. Let the error signal be defined as 𝑒(𝑡) = 𝑟(𝑡)−𝑦(𝑡). Assuming the\nreference input 𝑟(𝑡) = 0 for all 𝑡, the steady-state error 𝑒(∞), due to a unit step\ndisturbance 𝑑(𝑡), is _________ (rounded off to two decimal places).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q60-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q60"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": -0.11,
+            "max": -0.09
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CS",
+        "primary_tag": "CS.time-domain.steady-state-error",
+        "secondary_tags": [
+          "CS.modeling.block-diagram"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 49,
+        "pdf_pages": [
+          49
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q61",
+      "q_num": 61,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "The transition diagram of a discrete memoryless channel with three input symbols\nand three output symbols is shown in the figure. The transition probabilities are as\nmarked.\nThe parameter 𝛼 lies in the interval [0.25,1]. The value of 𝛼 for which the capacity\nof this channel is maximized, is ________ (rounded off to two decimal places).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q61-fig1.png",
+          "kind": "diagram",
+          "alt": "Diagram for EC-2022-S1-Q61"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 1.0,
+            "max": 1.0
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "NS",
+        "primary_tag": "NS.lti.poles-zeros-stability",
+        "secondary_tags": [],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 50,
+        "pdf_pages": [
+          50
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text_with_diagram"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q62",
+      "q_num": 62,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider communication over a memoryless binary symmetric channel using a\n(7, 4) Hamming code. Each transmitted bit is received correctly with probability\n(1−𝜖), and flipped with probability 𝜖. For each codeword transmission, the receiver\nperforms minimum Hamming distance decoding, and correctly decodes the message\nbits if and only if the channel introduces at most one bit error.\nFor 𝜖 = 0.1, the probability that a transmitted codeword is decoded correctly is\n_________ (rounded off to two decimal places).",
+      "figures": [],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 0.84,
+            "max": 0.86
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CM",
+        "primary_tag": "CM.digital.error-control-hamming-crc",
+        "secondary_tags": [
+          "NS.lti.poles-zeros-stability",
+          "NS.dt-signals.fir-iir-design"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 50,
+        "pdf_pages": [
+          50
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q63",
+      "q_num": 63,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider a channel over which either symbol 𝑥 or symbol 𝑥 is transmitted. Let the\n(cid:3002) (cid:3003)\noutput of the channel 𝑌 be the input to a maximum likelihood (ML) detector at the\nreceiver. The conditional probability density functions for 𝑌 given 𝑥 and 𝑥 are:\n(cid:3002) (cid:3003)\n𝑓 (𝑦) = 𝑒(cid:2879)((cid:3052)(cid:2878)(cid:2869))𝑢(𝑦 +1),\n(cid:3026)|(cid:3051)\n(cid:3250)\n𝑓 (𝑦) = 𝑒((cid:3052)(cid:2879)(cid:2869))(cid:3435)1−𝑢(𝑦 − 1)(cid:3439),\n(cid:3026)|(cid:3051)\n(cid:3251)\nwhere 𝑢(⋅) is the standard unit step function. The probability of symbol error for this\nsystem is _________ (rounded off to two decimal places).",
+      "figures": [],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 0.22,
+            "max": 0.25
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CM",
+        "primary_tag": "CM.digital.map-ml-matched-filter",
+        "secondary_tags": [
+          "EM.probability.bayes-conditional"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 51,
+        "pdf_pages": [
+          51
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q64",
+      "q_num": 64,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "Consider a real valued source whose samples are independent and identically\ndistributed random variables with the probability density function, 𝑓(𝑥), as shown in\nthe figure.\nConsider a 1 bit quantizer that maps positive samples to value 𝛼 and others to value\n𝛽. If 𝛼∗ and 𝛽∗ are the respective choices for 𝛼 and 𝛽 that minimize the mean square\nquantization error, then (𝛼∗ −𝛽∗) = _________ (rounded off to two decimal places).",
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q64-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q64 (labels_beside_image)"
+        }
+      ],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 1.15,
+            "max": 1.18
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "CM",
+        "primary_tag": "CM.digital.pcm-dpcm-dm",
+        "secondary_tags": [
+          "EM.probability.mean-variance"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 51,
+        "pdf_pages": [
+          51
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "question_card_fallback"
+      }
+    },
+    {
+      "id": "EC-2022-S1-Q65",
+      "q_num": 65,
+      "section": "EC",
+      "type": "NAT",
+      "marks": 2,
+      "negative_marks": 0,
+      "negative_fraction": "0",
+      "shared_context_id": null,
+      "stem_md": "In an electrostatic field, the electric displacement density vector, 𝐷(cid:4652)(cid:4652)⃗, is given by\n𝐷(cid:4652)(cid:4652)⃗(𝑥,𝑦,𝑧) = (𝑥(cid:2871) 𝚤⃗+𝑦(cid:2871) 𝚥⃗+𝑥𝑦(cid:2870) 𝑘(cid:4652)⃗ ) C/m2,\nwhere 𝚤⃗, 𝚥⃗, 𝑘(cid:4652)⃗ are the unit vectors along 𝑥-axis, 𝑦-axis, and 𝑧-axis, respectively.\nConsider a cubical region 𝑅 centered at the origin with each side of length 1 m, and\nvertices at (±0.5 m,±0.5 m,±0.5 m). The electric charge enclosed within 𝑅 is\n_________ C (rounded off to two decimal places).",
+      "figures": [],
+      "options": null,
+      "answer_key": {
+        "marks_to_all": false,
+        "choices": null,
+        "nat_ranges": [
+          {
+            "min": 0.48,
+            "max": 0.52
+          }
+        ],
+        "unit": null,
+        "official_key_verified": true
+      },
+      "taxonomy": {
+        "subject_code": "EMAG",
+        "primary_tag": "EMAG.maxwell.differential-integral-forms",
+        "secondary_tags": [
+          "EM.vector-calc.grad-div-curl"
+        ],
+        "gate_2027_status": "in_syllabus",
+        "oos_reason": null
+      },
+      "provenance": {
+        "pdf_page": 52,
+        "pdf_pages": [
+          52
+        ],
+        "key_revision": "official_final_key",
+        "extraction_mode": "text"
+      }
+    }
+  ]
+}
