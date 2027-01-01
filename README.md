@@ -2,6 +2,17 @@
 
 Open, structured JSON question bank and GATE 2027 EC syllabus tag taxonomy designed to power study apps, spaced-repetition mistake vaults, and daily practice bots (Telegram / WhatsApp) with zero login walls.
 
+## Use on Telegram (`@ec_qmania_bot`)
+
+Don't want to write code? Practice directly in Telegram with **[`@ec_qmania_bot`](https://t.me/ec_qmania_bot)**:
+
+- **`/subscribe`** — Daily **6:00 AM IST** questions-only PDF (18 verified official PYQs: 2 per subject across all 9 ECE subjects)
+- **`/today`** — Grab today's practice PDF anytime
+- **`/answers`** — Verified official IIT final answer keys + optional Gemini AI-assisted step-by-step explanations
+- **`/subject`** — 5-question unseen mini-PDF for any subject (tracked per user)
+
+Bot source code lives in [`gate-ece-bot/`](./gate-ece-bot/).
+
 ## Repository Structure
 
 ```text
