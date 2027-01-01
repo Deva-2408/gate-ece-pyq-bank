@@ -21,15 +21,111 @@
       "organizing_institute": "IIT Guwahati",
       "question_pdf_url": "https://gate2027.iitm.ac.in/download",
       "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
-      "sha256_question_pdf": null,
-      "sha256_answer_key_pdf": null
+      "sha256_question_pdf": "ba2ca8d147480695485cea9411020d5f7b6ff5766529bd8f95b6a0b850ca0773",
+      "sha256_answer_key_pdf": "adffe8de60903b5a74c2c8e7344ee541eea855edacc313f81cb8bf02a4486bd4"
     },
     {
       "paper_id": "EC-2025-S1",
       "organizing_institute": "IIT Roorkee",
       "question_pdf_url": "https://gate2027.iitm.ac.in/download",
       "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
-      "sha256_question_pdf": null,
+      "sha256_question_pdf": "fe940ace98711b8cb21505fa265044b23b382e649f427d2aea933696a67932ef",
+      "sha256_answer_key_pdf": "f6e9dab5223ac39b40ea829a0b036dafe4d73d91b2020de8f617e3104203ef04"
+    },
+    {
+      "paper_id": "EC-2024-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "sha256_question_pdf": "4f7f4b0af084b3b6a1c2aa9a844515722dfa63ae61e02a583e90917933b2bde8",
+      "sha256_answer_key_pdf": "ea9da050f1ece5d8d640781a0e6e94758924d07d064e42a3499507c56a825c1a"
+    },
+    {
+      "paper_id": "EC-2023-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "sha256_question_pdf": "38bf51bcd3ab44ddc8febcc39ebc5f09641cf28a045a33492da17fbb52e8d970",
+      "sha256_answer_key_pdf": "6925765c563b40105e153a95ed652c7c4d7d95056d9b6197d629372cb3784513"
+    },
+    {
+      "paper_id": "EC-2022-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "sha256_question_pdf": "890d52a60173aee6a8a5e01fc057ccf53bc1969e47324a25b219825dee2b709d",
+      "sha256_answer_key_pdf": "c06771669161b1268352c9d1f8b5b17cdc36445fdc6dd2adf8b027b97da53b96"
+    },
+    {
+      "paper_id": "EC-2021-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "sha256_question_pdf": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "sha256_answer_key_pdf": "e3efdfbe87b7492a3ba5325fc4e615879ba8107057be935bffdf0c98f2bb8fe3"
+    },
+    {
+      "paper_id": "EC-2020-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "35454b43ed44459f9489eb5bfaf4a85d3db7f79edb2933612d93962bc6159372",
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2019-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "73c7b52338e5e1eb568639d6305df1a95b884f144230c1596d5b869bf00f6daa",
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2018-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "49d633a9a809dda3221cf62f51e4cbe990b1e8f653f61490986ae1ff072f224a",
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2017-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "1c06f4d54dd4dea695aa1650d450eb54f0d3a2c76a5ada257c92b117d6a6d246",
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2017-S2",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "1e1bef78998fb3936e5ef4d5df39254c52c437da6f81cb3b417302c3ba08e0e7",
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2016-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "a83df4a7ce780a6c17d63e3dc80754c99490213582685c034c3447550a807ca0",
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2015-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "2e80524dd523445b02c62b7aa119c7028be07c91570c32ba18bba7aebd3e3a84",
+      "sha256_answer_key_pdf": null
+    },
+    {
+      "paper_id": "EC-2014-S1",
+      "organizing_institute": null,
+      "question_pdf_url": "https://gate2027.iitm.ac.in/download",
+      "answer_key_pdf_url": null,
+      "sha256_question_pdf": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
       "sha256_answer_key_pdf": null
     }
   ]
