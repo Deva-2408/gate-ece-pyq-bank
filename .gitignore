@@ -1,5 +1,6 @@
 # Personal study state & error logs (keep private)
 user-state/mistake-log.json
+user-state/served-ids.json
 user-state/scratchpads/
 
 # Downloaded official PDFs (link via sources/official-manifests.json instead)
