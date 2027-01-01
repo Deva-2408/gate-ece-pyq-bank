@@ -901,7 +901,7 @@ def parse_borderless_question_pdf(q_pdf: Path) -> list[ParsedQuestion]:
             continue
 
         # Continuation slice above first anchor if any non-header content exists
-        first_y = max(top_limit, anchors[0][0] - 4.0)
+        first_y = max(top_limit, anchors[0][0] - (18.0 if anchors[0][1] == "q" else 6.0))
         if current is not None and first_y - top_limit > 14.0:
             # Skip section header lines right above the first question
             pre_end = min([first_y] + [sy - 2.0 for sy in section_ys if top_limit < sy < first_y])
@@ -925,8 +925,15 @@ def parse_borderless_question_pdf(q_pdf: Path) -> list[ParsedQuestion]:
                     )
 
         for idx, (ay, kind, val) in enumerate(anchors):
-            seg_y0 = max(top_limit, ay - 4.0)
-            next_y = anchors[idx + 1][0] - 4.0 if idx + 1 < len(anchors) else bot_limit
+            top_pad = 18.0 if kind == "q" else 8.0
+            seg_y0 = max(top_limit, ay - top_pad)
+            if idx > 0:
+                seg_y0 = max(seg_y0, anchors[idx - 1][0] + 6.0)
+            if idx + 1 < len(anchors):
+                next_pad = 18.0 if anchors[idx + 1][1] == "q" else 8.0
+                next_y = max(seg_y0 + 6.0, anchors[idx + 1][0] - next_pad)
+            else:
+                next_y = bot_limit
             # Stop before any section header sitting between this anchor and the next
             between_secs = [sy - 3.0 for sy in section_ys if seg_y0 + 8.0 < sy < next_y]
             seg_y1 = min([next_y] + between_secs) if between_secs else next_y

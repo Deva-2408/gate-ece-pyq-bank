@@ -226,7 +226,9 @@
       "taxonomy": {
         "subject_code": "GA",
         "primary_tag": "GA.quantitative.geometry",
-        "secondary_tags": [],
+        "secondary_tags": [
+          "GA.analytical.series-coding"
+        ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -514,7 +516,7 @@
       },
       "taxonomy": {
         "subject_code": "GA",
-        "primary_tag": "GA.quantitative.arithmetic",
+        "primary_tag": "GA.quantitative.data-interpretation",
         "secondary_tags": [],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
@@ -1472,8 +1474,8 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "NS",
-        "primary_tag": "NS.circuits.node-mesh",
+        "subject_code": "EM",
+        "primary_tag": "EM.calculus.maxima-minima",
         "secondary_tags": [],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
@@ -1589,10 +1591,9 @@
       },
       "taxonomy": {
         "subject_code": "NS",
-        "primary_tag": "NS.transients.laplace-circuits",
+        "primary_tag": "NS.dt-signals.z-transform",
         "secondary_tags": [
-          "NS.dt-signals.dtft",
-          "NS.dt-signals.z-transform"
+          "NS.dt-signals.dtft"
         ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
@@ -1767,9 +1768,11 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "ED",
-        "primary_tag": "ED.junctions.mosfet-physics",
-        "secondary_tags": [],
+        "subject_code": "AC",
+        "primary_tag": "AC.amplifiers.small-signal-analysis",
+        "secondary_tags": [
+          "ED.junctions.mosfet-physics"
+        ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -1862,9 +1865,11 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "NS",
-        "primary_tag": "NS.circuits.node-mesh",
-        "secondary_tags": [],
+        "subject_code": "EM",
+        "primary_tag": "EM.ode-pde.euler-cauchy",
+        "secondary_tags": [
+          "EM.ode-pde.ivp-bvp"
+        ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -2248,7 +2253,7 @@
       },
       "taxonomy": {
         "subject_code": "NS",
-        "primary_tag": "NS.transients.rl-rc-rlc",
+        "primary_tag": "NS.circuits.phasors-power",
         "secondary_tags": [],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
@@ -2497,11 +2502,9 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "ED",
-        "primary_tag": "ED.junctions.mosfet-physics",
-        "secondary_tags": [
-          "AC.amplifiers.small-signal-analysis"
-        ],
+        "subject_code": "AC",
+        "primary_tag": "AC.amplifiers.differential-amplifiers",
+        "secondary_tags": [],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -2790,9 +2793,9 @@
       },
       "taxonomy": {
         "subject_code": "ED",
-        "primary_tag": "ED.transport.mobility-resistivity",
+        "primary_tag": "ED.transport.drift-diffusion",
         "secondary_tags": [
-          "ED.junctions.pn-junction"
+          "ED.transport.mobility-resistivity"
         ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
@@ -2852,9 +2855,11 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "ED",
-        "primary_tag": "ED.transport.poisson-continuity",
-        "secondary_tags": [],
+        "subject_code": "EMAG",
+        "primary_tag": "EMAG.maxwell.differential-integral-forms",
+        "secondary_tags": [
+          "EM.calculus.multiple-integrals"
+        ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -2967,8 +2972,8 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "NS",
-        "primary_tag": "NS.circuits.node-mesh",
+        "subject_code": "EM",
+        "primary_tag": "EM.calculus.definite-improper-integrals",
         "secondary_tags": [],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
@@ -3029,9 +3034,11 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "DC",
-        "primary_tag": "DC.sequential.counters-shift-registers",
-        "secondary_tags": [],
+        "subject_code": "EM",
+        "primary_tag": "EM.complex.cauchy-integral",
+        "secondary_tags": [
+          "EM.complex.laurent-residue"
+        ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -3090,9 +3097,11 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "DC",
-        "primary_tag": "DC.sequential.fsm-mealy-moore",
-        "secondary_tags": [],
+        "subject_code": "CS",
+        "primary_tag": "CS.state-space.state-transition-matrix",
+        "secondary_tags": [
+          "NS.lti.poles-zeros-stability"
+        ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -3152,10 +3161,10 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "EM",
-        "primary_tag": "EM.probability.random-variables-distributions",
+        "subject_code": "CM",
+        "primary_tag": "CM.info-theory.entropy",
         "secondary_tags": [
-          "CM.info-theory.entropy"
+          "EM.probability.random-variables-distributions"
         ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
@@ -3428,7 +3437,9 @@
       "taxonomy": {
         "subject_code": "EM",
         "primary_tag": "EM.linear-algebra.linear-equations",
-        "secondary_tags": [],
+        "secondary_tags": [
+          "EM.linear-algebra.vector-spaces"
+        ],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
@@ -3522,11 +3533,9 @@
         "official_key_verified": true
       },
       "taxonomy": {
-        "subject_code": "NS",
-        "primary_tag": "NS.circuits.node-mesh",
-        "secondary_tags": [
-          "AC.diode.clippers"
-        ],
+        "subject_code": "AC",
+        "primary_tag": "AC.diode.clippers",
+        "secondary_tags": [],
         "gate_2027_status": "in_syllabus",
         "oos_reason": null
       },
