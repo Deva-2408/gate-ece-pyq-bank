@@ -260,6 +260,7 @@ class KeyRecord:
     choices: list[str] | None
     nat_ranges: list[dict[str, float | int]] | None
     key_valid: bool
+    alt_choices: list[list[str]] | None = None
     key_note: str | None = None
 
 
@@ -332,33 +333,41 @@ def negative_info(q_type: str, marks: int) -> tuple[str, float | int]:
 
 def parse_key_payload(
     q_type: str, raw_key: str
-) -> tuple[bool, list[str] | None, list[dict[str, float | int]] | None, bool, str | None]:
-    """Return (marks_to_all, choices, nat_ranges, key_valid, note)."""
+) -> tuple[bool, list[str] | None, list[list[str]] | None, list[dict[str, float | int]] | None, bool, str | None]:
+    """Return (marks_to_all, choices, alt_choices, nat_ranges, key_valid, note)."""
     cleaned = re.sub(r"\s+", " ", raw_key or "").strip()
     upper = cleaned.upper().rstrip("*").strip()
     if upper == "MTA" or upper.startswith("MTA"):
-        return True, None, None, True, None
+        return True, None, None, None, True, None
 
     if q_type in {"MCQ", "MSQ"}:
         if OR_SPLIT_RE.search(cleaned):
             alts = OR_SPLIT_RE.split(cleaned)
-            first = [c.strip().upper() for c in re.split(r"[;,]", alts[0]) if c.strip()]
-            if first and all(c in VALID_CHOICES for c in first) and len(first) == len(set(first)):
-                return (
-                    False,
-                    sorted(first),
-                    None,
-                    False,
-                    f"Multi-alternative {q_type} key '{cleaned}' requires schema review",
-                )
-            return False, None, None, False, f"Unparseable multi-alternative {q_type} key '{cleaned}'"
+            parsed_alts: list[list[str]] = []
+            seen_alts: set[tuple[str, ...]] = set()
+            for alt_raw in alts:
+                tokens = [c.strip().upper() for c in re.split(r"[;,]", alt_raw) if c.strip()]
+                if not tokens or any(c not in VALID_CHOICES for c in tokens) or len(tokens) != len(set(tokens)):
+                    return False, None, None, None, False, f"Invalid alternative in {q_type} key '{cleaned}'"
+                if q_type == "MCQ" and len(tokens) != 1:
+                    return False, None, None, None, False, f"MCQ alternative has multiple choices in '{cleaned}'"
+                norm = sorted(tokens)
+                key_t = tuple(norm)
+                if key_t not in seen_alts:
+                    seen_alts.add(key_t)
+                    parsed_alts.append(norm)
+            if len(parsed_alts) >= 2:
+                return False, parsed_alts[0], parsed_alts, None, True, None
+            if len(parsed_alts) == 1:
+                return False, parsed_alts[0], None, None, True, None
+            return False, None, None, None, False, f"Unparseable multi-alternative {q_type} key '{cleaned}'"
 
         tokens = [c.strip().upper() for c in re.split(r"[;,]", cleaned) if c.strip()]
         if not tokens or any(c not in VALID_CHOICES for c in tokens) or len(tokens) != len(set(tokens)):
-            return False, None, None, False, f"Invalid {q_type} choices '{cleaned}'"
+            return False, None, None, None, False, f"Invalid {q_type} choices '{cleaned}'"
         if q_type == "MCQ" and len(tokens) != 1:
-            return False, sorted(tokens), None, False, f"MCQ key has multiple choices '{cleaned}'"
-        return False, sorted(tokens), None, True, None
+            return False, sorted(tokens), None, None, False, f"MCQ key has multiple choices '{cleaned}'"
+        return False, sorted(tokens), None, None, True, None
 
     if q_type == "NAT":
         segments = OR_SPLIT_RE.split(cleaned)
@@ -370,7 +379,7 @@ def parse_key_payload(
                 lo = parse_number(m_range.group(1))
                 hi = parse_number(m_range.group(2))
                 if lo > hi:
-                    return False, None, None, False, f"NAT range inverted in '{cleaned}'"
+                    return False, None, None, None, False, f"NAT range inverted in '{cleaned}'"
                 ranges.append({"min": lo, "max": hi})
                 continue
             m_single = NAT_SINGLE_RE.match(seg)
@@ -378,10 +387,10 @@ def parse_key_payload(
                 val = parse_number(m_single.group(1))
                 ranges.append({"min": val, "max": val})
                 continue
-            return False, None, None, False, f"Unparseable NAT key segment '{seg}' in '{cleaned}'"
-        return False, None, ranges, True, None
+            return False, None, None, None, False, f"Unparseable NAT key segment '{seg}' in '{cleaned}'"
+        return False, None, None, ranges, True, None
 
-    return False, None, None, False, f"Unknown question type '{q_type}'"
+    return False, None, None, None, False, f"Unknown question type '{q_type}'"
 
 
 def detect_key_columns(header_row: list[str | None]) -> dict[str, int] | None:
@@ -462,7 +471,7 @@ def parse_answer_key_pdf(key_pdf: Path) -> tuple[dict[int, KeyRecord], list[str]
     records: dict[int, KeyRecord] = {}
     for raw_q, section, q_type, raw_key, marks in raw_rows:
         norm_q = (max_ga + raw_q) if (ec_restarts and section == "EC") else raw_q
-        mta, choices, nat_ranges, key_valid, note = parse_key_payload(q_type, raw_key)
+        mta, choices, alt_choices, nat_ranges, key_valid, note = parse_key_payload(q_type, raw_key)
         if marks not in {1, 2}:
             key_valid = False
             note = f"Unexpected marks value {marks}"
@@ -485,6 +494,7 @@ def parse_answer_key_pdf(key_pdf: Path) -> tuple[dict[int, KeyRecord], list[str]
             choices=choices,
             nat_ranges=nat_ranges,
             key_valid=key_valid,
+            alt_choices=alt_choices,
             key_note=note,
         )
 
@@ -764,6 +774,201 @@ def parse_question_pdf(q_pdf: Path) -> list[ParsedQuestion]:
     return questions
 
 
+SECTION_HEADER_RE = re.compile(
+    r"^(?:Q\.\d+\s*[–—-]\s*Q\.\d+|General\s+Aptitude|Electronics\s+(?:and|&)\s+Communication)",
+    re.IGNORECASE,
+)
+
+
+def tight_content_bbox(
+    page: pymupdf.Page,
+    band: tuple[float, float, float, float],
+    rep_xrefs: set[int],
+) -> tuple[float, float, float, float]:
+    """Shrink a horizontal band vertically/horizontally to non-watermark content."""
+    bx0, by0, bx1, by1 = band
+    clip = pymupdf.Rect(*band)
+    ys: list[tuple[float, float]] = []
+    xs: list[tuple[float, float]] = []
+
+    for blk in page.get_text("dict", clip=clip).get("blocks", []):
+        if blk.get("type") != 0:
+            continue
+        for line in blk.get("lines", []):
+            lt = "".join(s.get("text", "") for s in line.get("spans", [])).strip()
+            if not lt:
+                continue
+            lx0, ly0, lx1, ly1 = (float(v) for v in line["bbox"])
+            if ly1 < by0 or ly0 > by1:
+                continue
+            ys.append((max(by0, ly0), min(by1, ly1)))
+            xs.append((max(bx0, lx0), min(bx1, lx1)))
+
+    for info in page.get_image_info(xrefs=True):
+        if info.get("xref", 0) in rep_xrefs:
+            continue
+        ib = tuple(float(v) for v in info["bbox"])
+        if rect_intersects(ib, band, pad=-1.5):
+            ys.append((max(by0, ib[1]), min(by1, ib[3])))
+            xs.append((max(bx0, ib[0]), min(bx1, ib[2])))
+
+    for d in page.get_drawings():
+        r = d.get("rect")
+        if r is None:
+            continue
+        db = (float(r.x0), float(r.y0), float(r.x1), float(r.y1))
+        if not rect_intersects(db, band, pad=-1.0):
+            continue
+        color = d.get("color") or d.get("fill")
+        if is_watermark_color(color):
+            continue
+        if db[2] - db[0] < 1.0 and db[3] - db[1] < 1.0:
+            continue
+        ys.append((max(by0, db[1]), min(by1, db[3])))
+        xs.append((max(bx0, db[0]), min(bx1, db[2])))
+
+    if not ys or not xs:
+        return band
+    return (
+        max(bx0, min(p[0] for p in xs) - 2.0),
+        max(by0, min(p[0] for p in ys) - 2.0),
+        min(bx1, max(p[1] for p in xs) + 2.0),
+        min(by1, max(p[1] for p in ys) + 2.0),
+    )
+
+
+def parse_borderless_question_pdf(q_pdf: Path) -> list[ParsedQuestion]:
+    """Fallback segmenter for borderless digital GATE PDFs (e.g. GATE 2024 IISc Bengaluru)."""
+    doc = pymupdf.open(str(q_pdf))
+    rep_xrefs = find_repeating_image_xrefs(doc)
+    questions: list[ParsedQuestion] = []
+    current: ParsedQuestion | None = None
+
+    for page_idx, page in enumerate(doc):
+        ph = float(page.rect.height)
+        pw = float(page.rect.width)
+        top_limit = 50.0
+        bot_limit = ph - 60.0
+        row_x0 = 64.0
+        row_x1 = pw - 50.0
+        col1_x0 = 112.0
+
+        words = page.get_text("words")
+        # Group words by (block, line) to check section headers
+        line_texts: dict[tuple[int, int], list[tuple]] = {}
+        for w in words:
+            line_texts.setdefault((w[5], w[6]), []).append(w)
+
+        anchors: list[tuple[float, str, int | str]] = []
+        section_ys: list[float] = []
+        for (bno, lno), lwords in line_texts.items():
+            lwords.sort(key=lambda item: item[0])
+            lx0 = float(lwords[0][0])
+            ly0 = float(lwords[0][1])
+            if ly0 < top_limit or ly0 > bot_limit:
+                continue
+            joined = " ".join(w[4] for w in lwords).strip()
+            if SECTION_HEADER_RE.match(joined) and any(
+                kw in joined.lower() for kw in ("carry", "general aptitude", "electronics", "mark")
+            ):
+                section_ys.append(ly0)
+                continue
+            first = lwords[0][4]
+            if 70.0 <= lx0 <= 92.0 and re.match(r"^Q\.\d+$", first):
+                anchors.append((ly0, "q", int(first[2:])))
+            elif 70.0 <= lx0 <= 92.0 and re.match(r"^\([A-D]\)$", first):
+                anchors.append((ly0, "opt", first[1]))
+
+        anchors.sort(key=lambda a: a[0])
+        if not anchors:
+            # Pure continuation page (if any)
+            if current is not None:
+                band = (row_x0, top_limit, row_x1, bot_limit)
+                c_txt = clean_pdf_text(page.get_text("text", clip=pymupdf.Rect(col1_x0, top_limit, row_x1, bot_limit)) or "")
+                t_row = tight_content_bbox(page, band, rep_xrefs)
+                if c_txt:
+                    has_opt = any(s.kind == "option" for s in current.segments)
+                    current.segments.append(
+                        QuestionSegment(
+                            page_idx=page_idx,
+                            row_bbox=t_row,
+                            col1_bbox=(col1_x0, t_row[1], t_row[2], t_row[3]),
+                            kind="diagram" if has_opt else "stem",
+                            option_key=None,
+                            text=c_txt,
+                        )
+                    )
+            continue
+
+        # Continuation slice above first anchor if any non-header content exists
+        first_y = max(top_limit, anchors[0][0] - 4.0)
+        if current is not None and first_y - top_limit > 14.0:
+            # Skip section header lines right above the first question
+            pre_end = min([first_y] + [sy - 2.0 for sy in section_ys if top_limit < sy < first_y])
+            if pre_end - top_limit > 14.0:
+                pre_band = (row_x0, top_limit, row_x1, pre_end)
+                pre_col1 = (col1_x0, top_limit, row_x1, pre_end)
+                pre_txt = clean_pdf_text(page.get_text("text", clip=pymupdf.Rect(*pre_col1)) or "")
+                pre_vis = inspect_bbox_visuals(page, pre_col1, rep_xrefs)
+                if pre_txt or pre_vis["has_images"] or pre_vis["has_diagram_drawings"]:
+                    t_row = tight_content_bbox(page, pre_band, rep_xrefs)
+                    has_opt = any(s.kind == "option" for s in current.segments)
+                    current.segments.append(
+                        QuestionSegment(
+                            page_idx=page_idx,
+                            row_bbox=t_row,
+                            col1_bbox=(col1_x0, t_row[1], t_row[2], t_row[3]),
+                            kind="diagram" if (not pre_txt or has_opt) else "stem",
+                            option_key=None,
+                            text=pre_txt,
+                        )
+                    )
+
+        for idx, (ay, kind, val) in enumerate(anchors):
+            seg_y0 = max(top_limit, ay - 4.0)
+            next_y = anchors[idx + 1][0] - 4.0 if idx + 1 < len(anchors) else bot_limit
+            # Stop before any section header sitting between this anchor and the next
+            between_secs = [sy - 3.0 for sy in section_ys if seg_y0 + 8.0 < sy < next_y]
+            seg_y1 = min([next_y] + between_secs) if between_secs else next_y
+            if seg_y1 <= seg_y0 + 6.0:
+                seg_y1 = next_y
+
+            raw_band = (row_x0, seg_y0, row_x1, seg_y1)
+            t_row = tight_content_bbox(page, raw_band, rep_xrefs)
+            # Keep left margin label Q.n / (A)-(D) inside row_bbox even if content bbox shifts right
+            t_row = (min(t_row[0], row_x0 + 6.0), min(t_row[1], seg_y0), t_row[2], t_row[3])
+            col1_bb = (col1_x0, t_row[1], max(col1_x0 + 10.0, t_row[2]), max(t_row[1] + 10.0, t_row[3]))
+            c_txt = clean_pdf_text(page.get_text("text", clip=pymupdf.Rect(*col1_bb)) or "")
+
+            if kind == "q":
+                current = ParsedQuestion(q_num=int(val))
+                questions.append(current)
+                current.segments.append(
+                    QuestionSegment(
+                        page_idx=page_idx,
+                        row_bbox=t_row,
+                        col1_bbox=col1_bb,
+                        kind="stem",
+                        option_key=None,
+                        text=c_txt,
+                    )
+                )
+            elif kind == "opt" and current is not None:
+                current.segments.append(
+                    QuestionSegment(
+                        page_idx=page_idx,
+                        row_bbox=t_row,
+                        col1_bbox=col1_bb,
+                        kind="option",
+                        option_key=str(val),
+                        text=c_txt,
+                    )
+                )
+
+    doc.close()
+    return questions
+
+
 def union_bbox(bboxes: list[tuple[float, float, float, float]]) -> tuple[float, float, float, float]:
     return (
         min(b[0] for b in bboxes),
@@ -996,6 +1201,12 @@ def main() -> int:
         review_entries.append(f"{paper_id} | KEY_MISSING | No --key-pdf supplied; all keys marked unverified.")
 
     parsed_questions = parse_question_pdf(args.q_pdf)
+    if not parsed_questions:
+        parsed_questions = parse_borderless_question_pdf(args.q_pdf)
+        if parsed_questions:
+            review_entries.append(
+                f"{paper_id} | BORDERLESS_FALLBACK_USED | Bordered table extraction yielded 0 rows; used coordinate-based borderless segmenter."
+            )
     q_by_num: dict[int, ParsedQuestion] = {}
     for pq in parsed_questions:
         if pq.q_num in q_by_num:
@@ -1010,6 +1221,9 @@ def main() -> int:
 
     doc = pymupdf.open(str(args.q_pdf))
     rep_xrefs = find_repeating_image_xrefs(doc)
+    first_page_text = doc[0].get_text("text") or "" if len(doc) else ""
+    m_org = re.search(r"Organizing\s+Institute\s*:\s*([^\n]+)", first_page_text, re.IGNORECASE)
+    pdf_org_inst = m_org.group(1).strip() if m_org else None
 
     # Determine ordered question list (union of key_map and extracted questions)
     all_q_nums = sorted(set(key_map.keys()) | set(q_by_num.keys()))
@@ -1231,6 +1445,16 @@ def main() -> int:
 
         unit = extract_unit(stem_text) if q_type == "NAT" else None
 
+        answer_key_obj: dict[str, Any] = {
+            "marks_to_all": krec.marks_to_all if krec else False,
+            "choices": krec.choices if krec else None,
+            "nat_ranges": krec.nat_ranges if krec else None,
+            "unit": unit,
+            "official_key_verified": official_key_verified,
+        }
+        if krec and krec.alt_choices:
+            answer_key_obj["alt_choices"] = krec.alt_choices
+
         q_obj: dict[str, Any] = {
             "id": qid,
             "q_num": q_num,
@@ -1243,13 +1467,7 @@ def main() -> int:
             "stem_md": stem_md,
             "figures": figures,
             "options": options_out,
-            "answer_key": {
-                "marks_to_all": krec.marks_to_all if krec else False,
-                "choices": krec.choices if krec else None,
-                "nat_ranges": krec.nat_ranges if krec else None,
-                "unit": unit,
-                "official_key_verified": official_key_verified,
-            },
+            "answer_key": answer_key_obj,
             "taxonomy": tax_obj,
             "provenance": {
                 "pdf_page": pdf_pages[0] if pdf_pages else None,
@@ -1269,7 +1487,7 @@ def main() -> int:
         "branch": "EC",
         "year": args.year,
         "set": args.set_num,
-        "organizing_institute": org_inst or "",
+        "organizing_institute": org_inst or pdf_org_inst or "",
         "total_marks": sum(q["marks"] for q in questions_out),
         "source_manifest_id": archive_id or "iitm-2027-official-portal",
         "shared_contexts": [],

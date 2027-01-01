@@ -13,13 +13,19 @@ DIST_DIR = ROOT / "dist"
 
 def main() -> None:
     DIST_DIR.mkdir(parents=True, exist_ok=True)
+    by_subject_dir = DIST_DIR / "by-subject"
+    by_subject_dir.mkdir(parents=True, exist_ok=True)
+    for stale in by_subject_dir.glob("*.json"):
+        stale.unlink()
+
     paper_files = sorted(PAPERS_DIR.rglob("*.json"))
 
     flat_questions = []
     by_subject = Counter()
     by_type = Counter()
     by_year = Counter()
-    by_status = Counter()
+    by_status = {"in_syllabus": 0, "partial": 0, "out_of_syllabus": 0}
+    subject_buckets: dict[str, list[dict]] = {}
 
     for pf in paper_files:
         paper = json.loads(pf.read_text(encoding="utf-8"))
@@ -31,10 +37,13 @@ def main() -> None:
                 **q,
             }
             flat_questions.append(item)
-            by_subject[q["taxonomy"]["subject_code"]] += 1
+            subj_code = q["taxonomy"]["subject_code"]
+            by_subject[subj_code] += 1
+            subject_buckets.setdefault(subj_code, []).append(item)
             by_type[q["type"]] += 1
             by_year[str(paper["year"])] += 1
-            by_status[q["taxonomy"]["gate_2027_status"]] += 1
+            st = q["taxonomy"]["gate_2027_status"]
+            by_status[st] = by_status.get(st, 0) + 1
 
     built_at = datetime.now(timezone.utc).isoformat()
 
@@ -57,10 +66,24 @@ def main() -> None:
     (DIST_DIR / "bank.min.json").write_text(
         json.dumps(bank, separators=(",", ":"), ensure_ascii=False), encoding="utf-8"
     )
+    for subj_code, items in sorted(subject_buckets.items()):
+        subj_payload = {
+            "schema_version": "1.0.0",
+            "built_at": built_at,
+            "subject_code": subj_code,
+            "total_questions": len(items),
+            "questions": items,
+        }
+        (by_subject_dir / f"{subj_code}.json").write_text(
+            json.dumps(subj_payload, separators=(",", ":"), ensure_ascii=False), encoding="utf-8"
+        )
     (DIST_DIR / "stats.json").write_text(
         json.dumps(stats, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
-    print(f"Built dist/bank.min.json ({len(flat_questions)} questions) and dist/stats.json.")
+    print(
+        f"Built dist/bank.min.json ({len(flat_questions)} questions), "
+        f"{len(subject_buckets)} dist/by-subject/*.json files, and dist/stats.json."
+    )
 
 
 if __name__ == "__main__":

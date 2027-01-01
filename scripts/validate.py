@@ -75,7 +75,11 @@ def validate_paper(path: Path, valid_subjects: set[str], valid_tags: set[str]) -
         if not isinstance(mta, bool):
             errors.append(f"{qid}: answer_key.marks_to_all must be boolean")
 
-        if not mta:
+        alt_choices = ak.get("alt_choices")
+        if mta:
+            if alt_choices is not None:
+                errors.append(f"{qid}: alt_choices must be omitted/null when marks_to_all is true")
+        else:
             if qtype in {"MCQ", "MSQ"}:
                 choices = ak.get("choices")
                 if not isinstance(choices, list) or not choices:
@@ -84,7 +88,32 @@ def validate_paper(path: Path, valid_subjects: set[str], valid_tags: set[str]) -
                     errors.append(f"{qid}: Invalid or duplicate choices {choices}")
                 elif qtype == "MCQ" and len(choices) != 1:
                     errors.append(f"{qid}: MCQ must have exactly 1 choice, got {choices}")
+
+                if alt_choices is not None:
+                    if not isinstance(alt_choices, list) or len(alt_choices) < 2:
+                        errors.append(f"{qid}: alt_choices must be a list of at least 2 choice lists")
+                    else:
+                        seen_sets: set[tuple[str, ...]] = set()
+                        for alt in alt_choices:
+                            if not isinstance(alt, list) or not alt:
+                                errors.append(f"{qid}: Each alt_choices entry must be a non-empty choice list, got {alt}")
+                            elif any(c not in VALID_CHOICES for c in alt) or len(alt) != len(set(alt)):
+                                errors.append(f"{qid}: Invalid or duplicate choice in alt_choices entry {alt}")
+                            elif qtype == "MCQ" and len(alt) != 1:
+                                errors.append(f"{qid}: MCQ alt_choices entry must have exactly 1 choice, got {alt}")
+                            else:
+                                key_tuple = tuple(sorted(alt))
+                                if key_tuple in seen_sets:
+                                    errors.append(f"{qid}: Duplicate choice set in alt_choices: {alt}")
+                                seen_sets.add(key_tuple)
+                        if isinstance(choices, list) and choices and all(isinstance(c, str) for c in choices):
+                            if tuple(sorted(choices)) not in seen_sets:
+                                errors.append(f"{qid}: choices {choices} must appear in alt_choices {alt_choices}")
+                            elif tuple(sorted(choices)) != tuple(sorted(alt_choices[0])) if (alt_choices and isinstance(alt_choices[0], list)) else False:
+                                errors.append(f"{qid}: choices {choices} should match alt_choices[0] {alt_choices[0]}")
             elif qtype == "NAT":
+                if alt_choices is not None:
+                    errors.append(f"{qid}: NAT questions must not specify alt_choices")
                 ranges = ak.get("nat_ranges")
                 if not isinstance(ranges, list) or not ranges:
                     errors.append(f"{qid}: NAT requires non-empty nat_ranges")

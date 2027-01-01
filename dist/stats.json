@@ -1,5 +1,5 @@
 {
-  "built_at": "2027-01-01T01:14:39.464503+00:00",
+  "built_at": "2027-01-01T06:25:59.654579+00:00",
   "total_papers": 1,
   "total_questions": 65,
   "by_subject": {
@@ -22,6 +22,8 @@
     "2025": 65
   },
   "by_gate_2027_status": {
-    "in_syllabus": 65
+    "in_syllabus": 65,
+    "out_of_syllabus": 0,
+    "partial": 0
   }
 }
