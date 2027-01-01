@@ -13,6 +13,7 @@ import { DAILY_PER_SUBJECT, SUBJECT_CODES } from "../src/config.js";
 import { buildDailyCaptionFromSnapshot } from "../src/daily.js";
 import { getGeminiModel } from "../src/gemini.js";
 import { generatePracticePdf, sanitizeForPdf } from "../src/pdf.js";
+import { isStorageConfigured } from "../src/storage.js";
 import type { BankIndex } from "../src/types.js";
 
 async function loadLocalBank(): Promise<BankIndex> {
@@ -101,6 +102,36 @@ test("GEMINI_MODEL env override falls back to gemini-helium", () => {
   } finally {
     if (prev === undefined) delete process.env.GEMINI_MODEL;
     else process.env.GEMINI_MODEL = prev;
+  }
+});
+
+test("isStorageConfigured accepts UPSTASH_REDIS_REST_* or KV_REST_API_* fallback", () => {
+  const keys = [
+    "UPSTASH_REDIS_REST_URL",
+    "UPSTASH_REDIS_REST_TOKEN",
+    "KV_REST_API_URL",
+    "KV_REST_API_TOKEN",
+  ] as const;
+  const saved = Object.fromEntries(keys.map((k) => [k, process.env[k]]));
+  try {
+    for (const k of keys) delete process.env[k];
+    assert.equal(isStorageConfigured(), false);
+
+    process.env.KV_REST_API_URL = "https://example.upstash.io";
+    process.env.KV_REST_API_TOKEN = "token-kv";
+    assert.equal(isStorageConfigured(), true);
+
+    delete process.env.KV_REST_API_URL;
+    assert.equal(isStorageConfigured(), false);
+
+    process.env.UPSTASH_REDIS_REST_URL = "https://example.upstash.io";
+    process.env.UPSTASH_REDIS_REST_TOKEN = "token-upstash";
+    assert.equal(isStorageConfigured(), true);
+  } finally {
+    for (const k of keys) {
+      if (saved[k] === undefined) delete process.env[k];
+      else process.env[k] = saved[k];
+    }
   }
 });
 

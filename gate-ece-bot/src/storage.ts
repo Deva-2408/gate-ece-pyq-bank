@@ -21,24 +21,41 @@ const KEYS = {
 
 let redisClient: Redis | null = null;
 
+function getRedisCredentials(): { url: string; token: string } | null {
+  const url = (
+    process.env.UPSTASH_REDIS_REST_URL?.trim() ||
+    process.env.KV_REST_API_URL?.trim() ||
+    ""
+  );
+  const token = (
+    process.env.UPSTASH_REDIS_REST_TOKEN?.trim() ||
+    process.env.KV_REST_API_TOKEN?.trim() ||
+    ""
+  );
+  if (!url || !token) return null;
+  return { url, token };
+}
+
 /**
  * Lazy Upstash Redis initialization so build-time module imports never crash
- * before UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN are configured.
+ * before Redis env vars are configured. Supports both UPSTASH_REDIS_REST_*
+ * and Vercel Upstash Marketplace's KV_REST_API_* env names.
  */
 function getRedis(): Redis {
   if (!redisClient) {
-    if (!process.env.UPSTASH_REDIS_REST_URL || !process.env.UPSTASH_REDIS_REST_TOKEN) {
+    const creds = getRedisCredentials();
+    if (!creds) {
       throw new Error(
-        "Upstash Redis env vars are missing (UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN).",
+        "Upstash Redis env vars are missing (UPSTASH_REDIS_REST_URL/TOKEN or KV_REST_API_URL/TOKEN).",
       );
     }
-    redisClient = Redis.fromEnv();
+    redisClient = new Redis({ url: creds.url, token: creds.token });
   }
   return redisClient;
 }
 
 export function isStorageConfigured(): boolean {
-  return Boolean(process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN);
+  return getRedisCredentials() !== null;
 }
 
 export async function addSubscriber(chatId: string): Promise<boolean> {
