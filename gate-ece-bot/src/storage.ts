@@ -11,7 +11,7 @@ import type { BatchSnapshot, DailyPaperSnapshot } from "./types.js";
 const KEYS = {
   subscribers: "ec_qmania:subscribers",
   dailyPaper: (dateKey: string) => `ec_qmania:daily:${dateKey}`,
-  dailyFileId: (dateKey: string) => `ec_qmania:daily_file_id:${dateKey}`,
+  dailyFileId: (dateKey: string) => `ec_qmania:daily_file_id:v2:${dateKey}`,
   dailySeen: (code: SubjectCode) => `ec_qmania:daily_seen:${code}`,
   userSeen: (chatId: string, code: SubjectCode) => `ec_qmania:user_seen:${chatId}:${code}`,
   batch: (id: string) => `ec_qmania:batch:${id}`,

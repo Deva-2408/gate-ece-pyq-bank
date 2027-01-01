@@ -593,8 +593,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q11-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q11"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q11 (cid_artifact)"
         }
       ],
       "options": [
@@ -639,7 +639,7 @@
           9
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -717,8 +717,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q13-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q13"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q13 (cid_artifact)"
         }
       ],
       "options": [
@@ -761,7 +761,7 @@
           11
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -896,7 +896,14 @@
       "negative_fraction": "1/3",
       "shared_context_id": null,
       "stem_md": "Consider a long rectangular bar of direct bandgap p-type semiconductor. The\nequilibrium hole density is 10(cid:2869)(cid:2875) cm3 and the intrinsic carrier concentration is\n10(cid:2869)(cid:2868) cm3. Electron and hole diffusion lengths are 2 𝜇m and 1 𝜇m, respectively.\nThe left side of the bar (𝑥 = 0) is uniformly illuminated with a laser having photon\nenergy greater than the bandgap of the semiconductor. Excess electron-hole pairs\nare generated ONLY at 𝑥 = 0 because of the laser. The steady state electron density\nat 𝑥 = 0 is 10(cid:2869)(cid:2872) cm3 due to laser illumination. Under these conditions and ignoring\nelectric field, the closest approximation (among the given options) of the steady state\nelectron density at 𝑥 = 2 𝜇m, is ___________ .",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q16-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q16 (cid_artifact)"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -939,7 +946,7 @@
           14
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -952,7 +959,14 @@
       "negative_fraction": "1/3",
       "shared_context_id": null,
       "stem_md": "In a non-degenerate bulk semiconductor with electron density 𝑛 = 10(cid:2869)(cid:2874) cm3, the\nvalue of 𝐸 −𝐸 = 200 meV, where 𝐸 and 𝐸 denote the bottom of the\n(cid:3004) (cid:3007)(cid:3041) (cid:3004) (cid:3007)(cid:3041)\nconduction band energy and electron Fermi level energy, respectively. Assume\nthermal voltage as 26 meV and the intrinsic carrier concentration is 10(cid:2869)(cid:2868) cm3. For\n𝑛 = 0.5×10(cid:2869)(cid:2874) cm3, the closest approximation of the value of (𝐸 −𝐸 ), among\n(cid:3004) (cid:3007)(cid:3041)\nthe given options, is __________.",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q17-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q17 (cid_artifact)"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -993,7 +1007,7 @@
           15
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -1074,8 +1088,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q19-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q19"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q19 (cid_artifact)"
         }
       ],
       "options": [
@@ -1120,7 +1134,7 @@
           17
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -1137,8 +1151,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q20-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q20"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q20 (cid_artifact)"
         }
       ],
       "options": [
@@ -1181,7 +1195,7 @@
           18
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -1320,8 +1334,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q23-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q23"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q23 (cid_artifact)"
         }
       ],
       "options": [
@@ -1367,7 +1381,7 @@
           21
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -1615,7 +1629,14 @@
       "negative_fraction": "0",
       "shared_context_id": null,
       "stem_md": "Select the correct statement(s) regarding CMOS implementation of NOT gates.",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q28-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q28 (cid_artifact)"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1656,7 +1677,7 @@
           25
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -1669,7 +1690,14 @@
       "negative_fraction": "0",
       "shared_context_id": null,
       "stem_md": "Let 𝐻(𝑋) denote the entropy of a discrete random variable 𝑋 taking 𝐾 possible\ndistinct real values. Which of the following statements is/are necessarily true?",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q29-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q29 (cid_artifact)"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1712,7 +1740,7 @@
           26
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -1885,7 +1913,14 @@
       "negative_fraction": "0",
       "shared_context_id": null,
       "stem_md": "Let 𝑥 (𝑡) = 𝑒(cid:2879)(cid:3047)𝑢(𝑡) and 𝑥 (𝑡) = 𝑢(𝑡)−𝑢(𝑡−2), where 𝑢(⋅) denotes the unit step\n(cid:2869) (cid:2870)\nfunction.\nIf 𝑦(𝑡) denotes the convolution of 𝑥 (𝑡) and 𝑥 (𝑡), then lim 𝑦(𝑡) = _________\n(cid:2869) (cid:2870)\n(cid:3047)→(cid:2998)\n(rounded off to one decimal place).",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q33-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q33 (cid_artifact)"
+        }
+      ],
       "options": null,
       "answer_key": {
         "marks_to_all": false,
@@ -1912,7 +1947,7 @@
           28
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -1929,8 +1964,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q34-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q34"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q34 (cid_artifact)"
         }
       ],
       "options": null,
@@ -1961,7 +1996,7 @@
           29
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2141,8 +2176,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q38-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q38"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q38 (cid_artifact)"
         }
       ],
       "options": [
@@ -2185,7 +2220,7 @@
           31
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2261,7 +2296,14 @@
       "negative_fraction": "2/3",
       "shared_context_id": null,
       "stem_md": "Consider an ideal long channel nMOSFET (enhancement-mode) with gate length\n10 µm and width 100 µm. The product of electron mobility (µ ) and oxide\n(cid:3041)\ncapacitance per unit area (𝐶 ) is µ 𝐶 = 1 mA/V2. The threshold voltage of the\n(cid:3016)(cid:3025) (cid:3041) (cid:3016)(cid:3025)\ntransistor is 1 V. For a gate-to-source voltage 𝑉 = [2−sin(2𝑡)] V and drain-to-\n(cid:3008)(cid:3020)\nsource voltage 𝑉 = 1 V (substrate connected to the source), the maximum value\n(cid:3005)(cid:3020)\nof the drain-to-source current is ________.",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q40-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q40 (cid_artifact)"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2302,7 +2344,7 @@
           33
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2319,8 +2361,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q41-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q41"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q41 (cid_artifact)"
         }
       ],
       "options": [
@@ -2363,7 +2405,7 @@
           34
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2380,8 +2422,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q42-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q42"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q42 (cid_artifact)"
         }
       ],
       "options": [
@@ -2426,7 +2468,7 @@
           35
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2443,8 +2485,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q43-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q43"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q43 (cid_artifact)"
         }
       ],
       "options": [
@@ -2489,7 +2531,7 @@
           36
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2629,8 +2671,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q46-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q46"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q46 (cid_artifact)"
         }
       ],
       "options": [
@@ -2674,7 +2716,7 @@
           39
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2749,8 +2791,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q48-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q48"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q48 (cid_artifact)"
         }
       ],
       "options": [
@@ -2807,7 +2849,14 @@
       "negative_fraction": "0",
       "shared_context_id": null,
       "stem_md": "Consider a Boolean gate (D) where the output 𝑌 is related to the inputs 𝐴 and 𝐵 as,\n𝑌 = 𝐴+𝐵(cid:3364), where + denotes logical OR operation. The Boolean inputs ‘0’ and ‘1’\nare also available separately. Using instances of only D gates and inputs ‘0’ and ‘1’,\n__________ (select the correct option(s)).",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q49-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q49 (cid_artifact)"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2849,7 +2898,7 @@
           42
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -2988,7 +3037,14 @@
       "negative_fraction": "0",
       "shared_context_id": null,
       "stem_md": "A waveguide consists of two infinite parallel plates (perfect conductors) at a\nseparation of 10(cid:2879)(cid:2872) cm, with air as the dielectric. Assume the speed of light in air to\nbe 3×10(cid:2876) m/s. The frequency/frequencies of TM waves which can propagate in\nthis waveguide is/are _______.",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q52-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q52 (cid_artifact)"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3027,7 +3083,7 @@
           44
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -3044,8 +3100,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q53-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q53"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q53 (cid_artifact)"
         }
       ],
       "options": null,
@@ -3074,7 +3130,7 @@
           45
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -3189,8 +3245,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q56-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q56"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q56 (cid_artifact)"
         }
       ],
       "options": null,
@@ -3222,7 +3278,7 @@
           47
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -3286,8 +3342,8 @@
         {
           "id": "fig1",
           "path": "assets/figures/2022/EC-2022-S1-Q58-fig1.png",
-          "kind": "diagram",
-          "alt": "Diagram for EC-2022-S1-Q58"
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q58 (cid_artifact)"
         }
       ],
       "options": null,
@@ -3318,7 +3374,7 @@
           48
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text_with_diagram"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -3517,7 +3573,14 @@
       "negative_fraction": "0",
       "shared_context_id": null,
       "stem_md": "Consider a channel over which either symbol 𝑥 or symbol 𝑥 is transmitted. Let the\n(cid:3002) (cid:3003)\noutput of the channel 𝑌 be the input to a maximum likelihood (ML) detector at the\nreceiver. The conditional probability density functions for 𝑌 given 𝑥 and 𝑥 are:\n(cid:3002) (cid:3003)\n𝑓 (𝑦) = 𝑒(cid:2879)((cid:3052)(cid:2878)(cid:2869))𝑢(𝑦 +1),\n(cid:3026)|(cid:3051)\n(cid:3250)\n𝑓 (𝑦) = 𝑒((cid:3052)(cid:2879)(cid:2869))(cid:3435)1−𝑢(𝑦 − 1)(cid:3439),\n(cid:3026)|(cid:3051)\n(cid:3251)\nwhere 𝑢(⋅) is the standard unit step function. The probability of symbol error for this\nsystem is _________ (rounded off to two decimal places).",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q63-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q63 (cid_artifact)"
+        }
+      ],
       "options": null,
       "answer_key": {
         "marks_to_all": false,
@@ -3546,7 +3609,7 @@
           51
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     },
     {
@@ -3608,7 +3671,14 @@
       "negative_fraction": "0",
       "shared_context_id": null,
       "stem_md": "In an electrostatic field, the electric displacement density vector, 𝐷(cid:4652)(cid:4652)⃗, is given by\n𝐷(cid:4652)(cid:4652)⃗(𝑥,𝑦,𝑧) = (𝑥(cid:2871) 𝚤⃗+𝑦(cid:2871) 𝚥⃗+𝑥𝑦(cid:2870) 𝑘(cid:4652)⃗ ) C/m2,\nwhere 𝚤⃗, 𝚥⃗, 𝑘(cid:4652)⃗ are the unit vectors along 𝑥-axis, 𝑦-axis, and 𝑧-axis, respectively.\nConsider a cubical region 𝑅 centered at the origin with each side of length 1 m, and\nvertices at (±0.5 m,±0.5 m,±0.5 m). The electric charge enclosed within 𝑅 is\n_________ C (rounded off to two decimal places).",
-      "figures": [],
+      "figures": [
+        {
+          "id": "fig1",
+          "path": "assets/figures/2022/EC-2022-S1-Q65-fig1.png",
+          "kind": "card",
+          "alt": "Question card for EC-2022-S1-Q65 (cid_artifact)"
+        }
+      ],
       "options": null,
       "answer_key": {
         "marks_to_all": false,
@@ -3637,7 +3707,7 @@
           52
         ],
         "key_revision": "official_final_key",
-        "extraction_mode": "text"
+        "extraction_mode": "question_card_fallback"
       }
     }
   ]

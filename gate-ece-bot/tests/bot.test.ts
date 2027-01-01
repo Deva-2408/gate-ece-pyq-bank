@@ -60,6 +60,33 @@ test("formatAnswerSummary handles MCQ, MSQ, NAT, and MTA from live bank", async 
   assert.ok(mta && formatAnswerSummary(mta).startsWith("MTA"));
 });
 
+test("sanitizeForPdf produces zero unexpected '?' replacements across all text-rendered questions", async () => {
+  const bank = await loadLocalBank();
+  const textRendered = filterInSyllabus(bank.questions).filter(
+    (q) => !q.figures.some((f) => f.kind === "card"),
+  );
+  assert.ok(textRendered.length > 0);
+
+  for (const q of textRendered) {
+    const texts = [q.stem_md, ...(q.options ?? []).map((o) => o.text_md)];
+    for (const raw of texts) {
+      const literalQuestions = (raw.match(/\?/g) ?? []).length;
+      const sanitized = sanitizeForPdf(raw);
+      const outputQuestions = (sanitized.match(/\?/g) ?? []).length;
+      assert.equal(
+        outputQuestions,
+        literalQuestions,
+        `Unexpected '?' replacement in ${q.id}: raw=${JSON.stringify(raw)} sanitized=${JSON.stringify(sanitized)}`,
+      );
+    }
+  }
+
+  const q58 = bank.questions.find((q) => q.id === "EC-2024-S1-Q58");
+  assert.ok(q58);
+  const q58Clean = sanitizeForPdf(q58.stem_md);
+  assert.ok(q58Clean.includes("Gamma = 0.6"), `Expected Gamma = 0.6 in EC-2024-S1-Q58, got: ${q58Clean}`);
+});
+
 test("sanitizeForPdf safely converts all 389 live questions with zero non-WinAnsi chars", async () => {
   const bank = await loadLocalBank();
   const inSyllabus = filterInSyllabus(bank.questions);

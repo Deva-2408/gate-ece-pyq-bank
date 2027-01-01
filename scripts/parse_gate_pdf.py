@@ -1299,6 +1299,8 @@ def main() -> int:
         )
         stem_has_heavy_math = any(v["heavy_math"] for v in vis_stem)
         sparse_text = len(re.sub(r"[^A-Za-z0-9]", "", stem_text)) < 20
+        raw_opt_text = "\n".join(s.text for s in opt_segs.values())
+        has_cid_artifact = "(cid:" in stem_text or "(cid:" in raw_opt_text
 
         figures: list[dict[str, Any]] = []
         extraction_mode = "text"
@@ -1310,6 +1312,7 @@ def main() -> int:
                 or opt_has_heavy_math
                 or stem_has_heavy_math
                 or stem_has_text_beside_img
+                or has_cid_artifact
             )
             need_diagram = (not need_card) and (stem_has_images or stem_has_diag_drawings)
 
@@ -1338,6 +1341,8 @@ def main() -> int:
                     reasons.append("heavy_2d_math")
                 if stem_has_text_beside_img:
                     reasons.append("labels_beside_image")
+                if has_cid_artifact:
+                    reasons.append("cid_artifact")
                 reason_str = ",".join(reasons) or "visual_fidelity"
                 figures.append(
                     {
